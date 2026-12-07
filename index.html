@@ -100,7 +100,22 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:v
 .editorial-copy p:last-child{margin:0;font-size:14px;color:#4f6156;line-height:1.6;word-break:keep-all}
 .editorial-photo{position:relative;min-height:240px;overflow:hidden}.editorial-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.editorial-photo span{position:absolute;bottom:9px;right:12px;background:#fffdf5;color:#37483e;font-size:10px;padding:2px 7px}
 @media(max-width:650px){.editorial-banner{grid-template-columns:1fr}.editorial-photo{min-height:190px}.editorial-copy{padding:25px}.editorial-copy h2{font-size:29px}}
-.hero2{min-height:0;gap:40px;padding:24px 0 12px}.hero2 h1{font-size:clamp(32px,4.2vw,50px);word-break:keep-all}.simple-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0 30px}.simple-flow a{display:flex;flex-direction:column;gap:8px;padding:20px 13px;text-decoration:none;border-right:1px solid var(--line)}.simple-flow a:last-child{border:0}.simple-flow a:hover{background:#eaece3}.simple-flow small{color:var(--green);font-weight:700}.simple-flow b{font-size:18px}.simple-flow span,.simple-benefits p{font-size:14px;color:var(--sub);margin:0}.simple-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid var(--line);padding-top:20px}.simple-benefits h3{color:var(--green)}@media(max-width:760px){.simple-flow{grid-template-columns:1fr}.simple-flow a{border-right:0;border-bottom:1px solid var(--line);padding:14px}.simple-benefits{grid-template-columns:1fr;gap:14px}}</style>
+.hero2{min-height:0;gap:40px;padding:24px 0 12px}.hero2 h1{font-size:clamp(32px,4.2vw,50px);word-break:keep-all}.simple-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0 30px}.simple-flow a{display:flex;flex-direction:column;gap:8px;padding:20px 13px;text-decoration:none;border-right:1px solid var(--line)}.simple-flow a:last-child{border:0}.simple-flow a:hover{background:#eaece3}.simple-flow small{color:var(--green);font-weight:700}.simple-flow b{font-size:18px}.simple-flow span,.simple-benefits p{font-size:14px;color:var(--sub);margin:0}.simple-benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid var(--line);padding-top:20px}.simple-benefits h3{color:var(--green)}@media(max-width:760px){.simple-flow{grid-template-columns:1fr}.simple-flow a{border-right:0;border-bottom:1px solid var(--line);padding:14px}.simple-benefits{grid-template-columns:1fr;gap:14px}}.bighero{display:grid;grid-template-columns:1.05fr 1fr;border-radius:24px;overflow:hidden;margin-top:8px;background:#14281e;min-height:540px}
+.bighero .in{padding:56px 48px;color:#fff;display:flex;flex-direction:column;justify-content:center}
+.bighero .eyebrow{color:#e8b64c}.bighero h1{color:#fff;font-size:clamp(36px,4.8vw,60px);line-height:1.12;margin:12px 0 18px;letter-spacing:-.02em}
+.bighero p{color:rgba(255,255,255,.86);font-size:17px;line-height:1.7;margin:0 0 26px}
+.bighero .btn.y{background:#e8b64c;color:#14281e;border-color:#e8b64c}.bighero .btn.w{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.bighero .pic{position:relative;min-height:320px}.bighero .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.bighero .pic .tag{position:absolute;right:12px;top:12px;left:auto;width:auto}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:20px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.facts div{padding:22px;border-right:1px solid var(--line)}.facts div:last-child{border:0}
+.facts b{display:block;font-size:34px;font-weight:800;letter-spacing:-.02em}.facts span{color:var(--sub);font-size:14px}
+.facts small{display:block;color:var(--sub);font-size:11px;margin-top:6px}
+.ps{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}.ps .card h3{margin-top:0}
+.ps .bad{background:#f6f4ef}.ps .good{background:#14281e;color:#fff}.ps .good .note,.ps .good li{color:rgba(255,255,255,.85)}
+.ps ul{margin:8px 0 0;padding-left:18px;line-height:1.8}
+@media(max-width:760px){.bighero{grid-template-columns:1fr}.bighero .in{padding:32px 24px;order:2}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:0}.facts div{border-bottom:1px solid var(--line)}.ps{grid-template-columns:1fr}}
+</style>
 <style>
 :root{--ink:#0c0c0d;--sub:#6e6e73;--line:#e8e8ea;--paper:#ffffff;--soft:#f5f5f7;--yuja:#f2a516;--yuja-d:#b97500;--green:#2f6b4a;--red:#b5483a}
 body{background:var(--paper);font-size:16px;line-height:1.65;letter-spacing:-.01em;word-break:keep-all}
@@ -208,7 +223,19 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <main>
 <!-- 1 소개 -->
 <section id="s-intro">
-<div class="hero2"><div><p class="eyebrow">K-AGRI GLOBAL LOOP / JEONNAM</p><h1>전남의 좋은 상품에<br>새로운 고객을 연결합니다.</h1><p class="lead">전남대 유학생과 지역 외국인의 소비자 경험을 바탕으로 농식품 기업의 마케팅, 상품 구매, 산지 체험을 연결합니다.</p><div class="btns"><a class="btn y" href="#company">기업 서비스 체험</a><a class="btn w" href="#taster">유학생 참여 체험</a></div></div><div class="ph hero-img"><img src="img/hero.jpg" alt="지역 농식품을 체험하는 외국인 소비자"><span class="tag">연출 이미지</span></div></div>
+<div class="bighero"><div class="in"><p class="eyebrow">JNU Global Taster x Jeonnam Food</p><h1>전남의 맛을,<br>세계의 청년이<br>먼저 맛봅니다.</h1>
+<p>전남대 외국인 유학생이 전남 농식품의 첫 외국인 소비자이자 모국어 마케터가 됩니다. 시식 평가에서 공동구매, 산지 방문, 지역 기업 취업까지 <b style="color:#e8b64c">실제 구매와 방문으로 측정</b>합니다.</p>
+<div class="btns"><a class="btn y" href="#survey">시식 설문 체험하기</a><a class="btn w" href="#taster">유학생으로 참여</a><a class="btn w" href="#company">기업으로 시작</a></div></div><div class="pic"><img src="img/hero_people.jpg" alt="여러 나라 유학생들이 전남 농식품을 함께 시식하는 모습"><span class="tag">연출 이미지</span></div></div>
+<div class="facts">
+<div><b>약 2,000명</b><span>전남대 외국인 유학생</span><small>코리아타임스, 2026.2</small></div>
+<div><b>5%</b><span>광주, 전남 유학생 정주율 수준</span><small>트윅, 2026.4</small></div>
+<div><b>6개 언어</b><span>모국어 시식 설문 작동 중</span><small>이 시연판 기준</small></div>
+<div><b>4단계</b><span>테이스터에서 기업 인턴까지</span><small>유학생 성장 사다리</small></div>
+</div>
+<div class="ps">
+<div class="card bad"><p class="eyebrow">Problem</p><h3>상품은 있는데, 외국인 반응을 알 길이 없습니다</h3><ul class="note"><li>해외 시장조사와 박람회는 작은 기업에 너무 비쌉니다</li><li>지역 외국인은 생활 소비자인데 모국어 정보와 구매 경로가 없습니다</li><li>유학생은 졸업하면 대부분 지역을 떠납니다</li></ul></div>
+<div class="card good"><p class="eyebrow">Solution</p><h3>유학생이 맛보고, 알리고, 팔고, 취업합니다</h3><ul><li>모국어 QR 시식 평가와 AI 국가별 리포트</li><li>모국어 콘텐츠와 외국인 커뮤니티 공동구매</li><li>남도 산지 체험과 지역 기업 인턴 추천</li></ul></div>
+</div>
 <div class="sechead"><p class="eyebrow">HOW IT WORKS</p><h2>시식에서 지역소비까지</h2></div>
 <div class="simple-flow"><a href="#company"><small>01</small><b>상품 등록</b><span>기업이 상품을 등록하고 QR 생성</span></a><a href="#survey"><small>02</small><b>모국어 평가</b><span>유학생이 시식하고 소비자 반응 기록</span></a><a href="#report"><small>03</small><b>시장 분석</b><span>맛, 가격, 구매의향을 분석해 개선</span></a><a href="#community"><small>04</small><b>지역 구매</b><span>다국어 홍보와 공동구매 연결</span></a><a href="#namdo"><small>05</small><b>남도 방문</b><span>산지 체험과 주변 상권 소비 연결</span></a></div>
 <div class="editorial-banner"><div class="editorial-copy"><p class="editorial-kicker">GLOBAL TALENT</p><h2>경험이 경력이 되는<br>유학생 성장 사다리</h2><p>테이스터 / 크리에이터 / 앰버서더 / 지역기업 인턴 연계</p><a class="btn w sm" style="margin-top:18px" href="#taster">성장 프로그램 보기</a></div><div class="editorial-photo"><img src="img/report.jpg" alt="지역기업 마케팅 실무 개념" loading="lazy"><span>연출 이미지</span></div></div>
