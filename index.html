@@ -79,6 +79,18 @@ td,th{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-a
 .ok{color:var(--green);font-weight:700}.ng{color:var(--red);font-weight:700}
 footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:var(--sub)}
 @media(max-width:760px){.steps,.kpis,.crit{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.hero{min-height:380px}.hero .t{padding:22px}nav{margin-left:0}}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.lv{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;position:relative}
+.lv i{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--sub)}
+.lv b{display:block;font-size:20px;margin:4px 0 2px}.lv .cnt{font-size:26px;font-weight:800}
+.lv p{margin:6px 0 0;font-size:14px;color:var(--sub)}.lv.on{border:2px solid var(--ink)}
+.lv.on:after{content:'현재 단계';position:absolute;top:12px;right:12px;font-size:11px;font-weight:700;background:var(--ink);color:#fff;border-radius:999px;padding:3px 8px}
+.pkg .price{font-size:28px;font-weight:800;margin:6px 0}.pkg ul{margin:8px 0 0;padding-left:18px;color:var(--sub);font-size:14px}
+.bar2{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin:8px 0}.bar2 i{display:block;height:100%;background:var(--ink)}
+.cert{border:2px solid var(--ink);border-radius:16px;padding:24px;text-align:center;margin-top:14px}
+.chk{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}.chk label{font-weight:400;display:flex;gap:6px;align-items:center;margin:0}.chk input{width:auto}
+@media(max-width:900px){.grid3,.ladder{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid3,.ladder{grid-template-columns:1fr}}
 </style>
 <style>
 :root{--ink:#0c0c0d;--sub:#6e6e73;--line:#e8e8ea;--paper:#ffffff;--soft:#f5f5f7;--yuja:#f2a516;--yuja-d:#b97500;--green:#2f6b4a;--red:#b5483a}
@@ -178,48 +190,62 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 </head>
 <body>
 <header><div class="bar">
-<div class="logo">K-AGRI <span>TASTE LOOP</span></div>
+<div class="logo">K-AGRI <span>GLOBAL LOOP</span></div>
 <span class="demo">시연 버전</span>
 <nav id="nav">
-<a href="#intro">소개</a><a href="#company">제품 등록</a><a href="#survey">시식 설문</a><a href="#store">점포</a><a href="#report">리포트</a><a href="#global">해외 검증</a>
+<a href="#intro">소개</a><a href="#taster">유학생 테이스터</a><a href="#company">제품 등록</a><a href="#survey">시식 설문</a><a href="#report">리포트</a><a href="#community">공동구매</a><a href="#namdo">남도 체험</a><a href="#store">점포</a><a href="#global">해외 검증</a>
 </nav></div></header>
 
 <main>
 <!-- 1 소개 -->
 <section id="s-intro">
 <div class="hero2">
-<div><p class="eyebrow">Jeonnam Tasting Lab</p><h1>전남에서 맛보고,<br>세계에서<br>검증합니다.</h1>
-<p class="lead">전남 농식품을 지역 상권에서 먼저 시식하고 실제 구매 행동을 분석합니다. 소비자 데이터로 제품을 개선한 뒤, 해외 현지에서 다시 검증하여 <b style="color:var(--ink)">수출 의사결정</b>을 지원합니다.</p>
-<div class="btns"><a class="btn y" href="#company">기업으로 시작</a><a class="btn w" href="#survey">시식 설문 체험</a></div></div>
-<div class="ph hero-img"><img src="img/hero.jpg" alt="전남 지역 전통시장에서 여러 나라 학생들이 유자차를 시식하는 모습"><span class="tag">연출 이미지</span></div>
+<div><p class="eyebrow">JNU Global Taster x Jeonnam Food</p><h1>전남대 유학생이<br>맛보고, 알리고,<br>세계로 잇습니다.</h1>
+<p class="lead">전남대 외국인 유학생이 전남 농식품의 첫 외국인 소비자이자 모국어 마케터가 됩니다. AI가 국가별 반응을 분석하고, 모국어 콘텐츠와 외국인 커뮤니티 공동구매, 남도 체험까지 연결해 <b style="color:var(--ink)">지역 기업의 매출과 유학생의 소득</b>을 함께 만듭니다.</p>
+<div class="btns"><a class="btn y" href="#taster">유학생으로 참여</a><a class="btn w" href="#company">기업으로 시작</a></div></div>
+<div class="ph hero-img"><img src="img/hero.jpg" alt="전통시장에서 여러 나라 학생들이 전남 농식품을 시식하는 모습"><span class="tag">연출 이미지</span></div>
 </div>
-<div class="stats"><div><b>5개 언어</b><span>모국어 시식 설문</span></div><div><b>3분</b><span>QR 설문 소요 시간</span></div><div><b>쿠폰 추적</b><span>인근 점포 실제 구매</span></div><div><b>2단계</b><span>전남 실증 후 해외 검증</span></div></div>
+<div class="stats"><div><b>6개 언어</b><span>모국어 시식 설문</span></div><div><b>4단계</b><span>유학생 성장 사다리</span></div><div><b>3개국</b><span>외국인 커뮤니티 공동구매</span></div><div><b>AI 리포트</b><span>국가별 반응 분석</span></div></div>
 
-<div class="sechead"><p class="eyebrow">01 How it works</p><h2>전남 실증에서 수출 결정까지,<br>하나의 루프로 연결합니다</h2></div>
+<div class="sechead"><p class="eyebrow">01 How it works</p><h2>시식에서 판매, 취업까지<br>하나의 루프로 연결합니다</h2></div>
 <div class="steps s5">
-<div class="step"><b>01 전남 지역 상권 유입</b>전남 농식품을 지역 소비자와 방문객에게 소개합니다</div>
-<div class="step"><b>02 현장 시식과 구매</b>다국어 QR 설문, 쿠폰 발급, 참여 점포 구매를 연결합니다</div>
-<div class="step"><b>03 AI 반응과 구매 분석</b>맛, 가격, 포장 평가와 실제 구매 행동을 비교합니다</div>
-<div class="step"><b>04 제품 개선과 재검증</b>소비자 데이터로 제품 개선 우선순위를 제시합니다</div>
-<div class="step"><b>05 해외 현지 검증과 수출 준비</b>목표국 소비자 반응과 현지 가격 수용도를 따로 확인합니다</div>
-</div>
-<div class="sechead"><p class="eyebrow">02 Pilot targets</p><h2>실증 목표</h2><p class="note" style="margin:0">아래는 모두 목표치이며 아직 달성한 성과가 아닙니다. 전남 지역 실증 후보지는 확정 전입니다.</p></div>
-<div class="kpis tg">
-<div class="kpi"><small>참여 농식품 기업</small><div>3곳</div><small>목표</small></div>
-<div class="kpi"><small>지역 실증 거점</small><div>2곳</div><small>목표, 후보지 협의 중</small></div>
-<div class="kpi"><small>유효 제품 평가</small><div>150건</div><small>목표</small></div>
-<div class="kpi"><small>쿠폰 사용</small><div>30건</div><small>목표</small></div>
-<div class="kpi"><small>기업별 개선 리포트</small><div>3건</div><small>목표</small></div>
-</div>
-<div class="card feature" style="margin-top:16px"><h3>해외 실증 계획</h3><p class="note" style="margin:0">목표국 <b>미국</b>. 현지 협력 거점 1곳(지인 네트워크) 확보, 시식 운영은 협의 예정. 해외 현지 소비자 20~30명(목표), 별도 재원 확보 시 추진. 국내 거주 외국인 응답과 해외 현지 소비자 응답은 따로 집계합니다.</p></div>
+<div class="step"><b>01 기업 상품 등록</b>전남 농식품 기업이 상품을 올리면 다국어 시식 QR이 만들어집니다</div>
+<div class="step"><b>02 유학생 시식과 모국어 설문</b>중국, 우즈베키스탄, 베트남 등 유학생이 자기 언어로 평가합니다</div>
+<div class="step"><b>03 AI 국가별 리포트</b>맛, 가격, 포장, 구매 의향을 국가별로 비교하고 개선안을 냅니다</div>
+<div class="step"><b>04 모국어 콘텐츠와 공동구매</b>유학생 숏폼과 후기로 외국인 커뮤니티 공동구매를 엽니다(운영사 대행)</div>
+<div class="step"><b>05 남도 체험과 인재 연결</b>산지 체험으로 지역 소비를 만들고, 우수 유학생을 기업 인턴으로 추천합니다</div>
 </div>
 
-<div class="sechead"><p class="eyebrow">03 Who benefits</p><h2>기업은 데이터를,<br>상권은 매출을 얻습니다</h2></div>
-<div class="grid2">
-<div class="card feature"><h3>기업에게</h3><p class="note" style="margin:0">작은 식품기업이 큰돈을 들이기 전에, 외국인 소비자가 맛보고 산 데이터로 제품을 고칠 수 있습니다.</p></div>
-<div class="card feature"><h3>시장에게</h3><p class="note" style="margin:0">시식한 손님이 쿠폰으로 인근 점포에서 구매해, 상권에 새로운 소비가 생깁니다.</p></div>
+<div class="sechead"><p class="eyebrow">02 Market</p><h2>유학생은 시작점,<br>시장은 단계적으로 넓힙니다</h2></div>
+<div class="grid3">
+<div class="card feature"><p class="eyebrow">1차 LOCAL</p><h3>전남대 유학생, 전남 거주 외국인</h3><p class="note" style="margin:0">반복 구매가 가능한 생활 소비자. 지역상품 구매와 소비자 데이터 확보</p></div>
+<div class="card feature"><p class="eyebrow">2차 NATIONAL</p><h3>국내 외국인 커뮤니티, 관광객</h3><p class="note" style="margin:0">국내 대학 외국인 학생 25만 명 시대. 국내 외국인 소비시장으로 확대</p></div>
+<div class="card feature"><p class="eyebrow">3차 GLOBAL</p><h3>유학생 고국 네트워크, 해외 소비자</h3><p class="note" style="margin:0">국내에서 검증된 상품만 해외로 보내 진출 비용을 줄입니다</p></div>
 </div>
-<p class="note" style="margin-top:40px">이 화면은 전남대 지역사회 아이디어 경진대회 제출용 작동 시연판입니다. 응답은 지금 쓰는 기기의 브라우저에만 저장됩니다.</p>
+
+<div class="sechead"><p class="eyebrow">03 Pilot targets</p><h2>6개월 실증 목표</h2><p class="note" style="margin:0">모두 목표치이며 아직 달성한 성과가 아닙니다. 대학 협력과 실증 후보지는 협의 전입니다.</p></div>
+<div class="kpis tg">
+<div class="kpi"><small>참여 지역 기업</small><div>5곳</div><small>목표</small></div>
+<div class="kpi"><small>참여 유학생</small><div>100명</div><small>목표</small></div>
+<div class="kpi"><small>유효 소비자 평가</small><div>500건</div><small>목표</small></div>
+<div class="kpi"><small>공동구매 판매</small><div>100건</div><small>목표</small></div>
+<div class="kpi"><small>인턴 추천</small><div>2명</div><small>목표</small></div>
+</div>
+
+<div class="sechead"><p class="eyebrow">04 Who benefits</p><h2>기업은 시장을, 유학생은 경력을,<br>지역은 소비를 얻습니다</h2></div>
+<div class="grid3">
+<div class="card feature"><h3>지역 기업에게</h3><p class="note" style="margin:0">해외 진출 전에 국가별 반응을 적은 비용으로 확인하고, 모국어 콘텐츠와 판매 채널까지 얻습니다.</p></div>
+<div class="card feature"><h3>유학생에게</h3><p class="note" style="margin:0">참여 보상과 포트폴리오, 활동 인증서를 얻고 지역 기업 취업으로 이어질 기회가 생깁니다.</p></div>
+<div class="card feature"><h3>지역에게</h3><p class="note" style="margin:0">외국인 공동구매와 산지 체험으로 농식품 구매와 상권 방문이 늘어납니다.</p></div>
+</div>
+
+<div class="sechead"><p class="eyebrow">05 For companies</p><h2>기업 패키지</h2><p class="note" style="margin:0">제안 가격입니다. 제품 원가, 배송비, 광고 매체비는 별도이며 실증 기간에 지불 의향을 확인해 조정합니다. 매출의 약 30%는 유학생 보상으로 씁니다.</p></div>
+<div class="grid3">
+<div class="card pkg"><p class="eyebrow">BASIC</p><div class="price">50만 원</div><h3 style="margin:0">시장성 검증</h3><ul><li>소비자 평가 50건</li><li>국가별 분석 리포트</li><li>AI 상품 개선 제안</li></ul></div>
+<div class="card pkg"><p class="eyebrow">STANDARD</p><div class="price">150만 원</div><h3 style="margin:0">글로벌 홍보</h3><ul><li>베이직 전체</li><li>다국어 숏폼 5편</li><li>상세페이지 3개 언어</li></ul></div>
+<div class="card pkg"><p class="eyebrow">PREMIUM</p><div class="price">300만 원</div><h3 style="margin:0">마케팅과 판매</h3><ul><li>스탠다드 전체</li><li>공동구매 운영 1개월</li><li>캠페인 성과 분석</li></ul></div>
+</div>
+<p class="note" style="margin-top:40px">이 화면은 전남대 지역사회 아이디어 경진대회 제출용 작동 시연판입니다. 응답과 활동 기록은 지금 쓰는 기기의 브라우저에만 저장됩니다.</p>
 </section>
 
 <!-- 2 제품 등록 -->
@@ -288,11 +314,61 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <div class="ph" style="aspect-ratio:21/9;margin-top:20px"><img src="img/report.jpg" alt="리포트로 개선 회의를 하는 식품기업 팀" style="object-position:center 40%"><span class="tag">연출 이미지</span></div>
 </section>
 
+<!-- 유학생 테이스터 -->
+<section id="s-taster">
+<div class="sechead top"><p class="eyebrow">For JNU International Students</p><h2>유학생 테이스터 성장 사다리</h2></div>
+<p class="lead">시식 평가로 시작해 콘텐츠 제작, 커뮤니티 마케팅, 지역 기업 인턴까지. 단계가 오를수록 보상과 경력 기회가 커집니다.</p>
+<div class="ladder" id="ladder"></div>
+<p class="note">1~3단계는 학기당, 4단계는 연간 목표 인원입니다. 보상액은 사업 설계를 위한 예시입니다.</p>
+<div class="grid2" style="margin-top:20px">
+<form class="card" id="tform"><h3>테이스터 등록</h3>
+<label>이름 또는 닉네임</label><input name="name" required placeholder="예: Aziz">
+<div class="row"><div><label>국적</label><select name="nat"><option>China</option><option>Uzbekistan</option><option>Vietnam</option><option>Mongolia</option><option>Other</option></select></div>
+<div><label>학과</label><input name="major" placeholder="경영학과"></div></div>
+<label>관심 활동</label><div class="chk"><label><input type="checkbox" name="a1" checked>시식 설문</label><label><input type="checkbox" name="a2">숏폼, 후기 제작</label><label><input type="checkbox" name="a3">커뮤니티 공유</label></div>
+<label>시간제취업 허가</label><select name="permit"><option value="yes">허가 받음</option><option value="plan">신청 예정</option><option value="no">없음</option></select>
+<div style="margin-top:16px"><button class="btn y">등록하기</button></div>
+<p class="note">유급 활동(크리에이터, 앰버서더)은 활동별 체류자격 요건을 사전에 확인하고, 학교 안내에 따라 허가 범위 안에서만 보상합니다. 판매, 결제, 배송 책임은 운영사가 집니다.</p></form>
+<div class="card" id="tport"></div>
+</div>
+</section>
+
+<!-- 커뮤니티 공동구매 -->
+<section id="s-community">
+<div class="sechead top"><p class="eyebrow">Community Commerce</p><h2>외국인 커뮤니티 공동구매</h2></div>
+<p class="lead">운영사가 국가별 채널 운영, 주문, 결제, 배송, 고객 응대를 대행합니다. 유학생 앰버서더는 모국어 후기와 링크만 공유합니다.</p>
+<div class="grid3">
+<div class="card feature"><p class="eyebrow">중국 유학생</p><h3>위챗 그룹</h3><p class="note" style="margin:0">중국어 상세페이지, 캠퍼스 픽업</p><span class="pill">개설 예정</span></div>
+<div class="card feature"><p class="eyebrow">우즈베키스탄 유학생</p><h3>텔레그램 채널</h3><p class="note" style="margin:0">우즈베크어, 러시아어 안내</p><span class="pill">개설 예정</span></div>
+<div class="card feature"><p class="eyebrow">베트남 유학생</p><h3>잘로 그룹</h3><p class="note" style="margin:0">베트남어 숏폼, 고향 선물 박스</p><span class="pill">개설 예정</span></div>
+</div>
+<div class="grid2" style="margin-top:20px">
+<form class="card" id="gform"><h3>공동구매 주문 <span class="pill">시연</span></h3>
+<label>상품</label><select name="pid" id="gpid"></select>
+<div id="gdesc" class="note"></div>
+<div class="row"><div><label>커뮤니티</label><select name="ch"><option>위챗 (중국)</option><option>텔레그램 (우즈베키스탄)</option><option>잘로 (베트남)</option></select></div>
+<div><label>수량</label><input name="qty" type="number" min="1" value="1"></div></div>
+<label>받는 방법</label><select name="how"><option>캠퍼스 픽업</option><option>택배</option><option>고향 선물 박스 (해외 소량 발송, 2단계)</option></select>
+<div style="margin-top:16px"><button class="btn y">주문 기록하기</button></div>
+<p class="note">실서비스에서는 운영사 결제 페이지로 연결합니다. 시연판은 주문 기록만 남깁니다.</p><p id="gmsg" class="ok"></p></form>
+<div class="card"><h3>공동구매 현황</h3><div id="gstat"></div></div>
+</div>
+<div class="card" style="margin-top:20px"><h3>역할 나눔</h3><table><tr><th>운영사</th><td>채널 운영, 주문과 결제, 배송, 고객 응대, 광고 집행</td></tr><tr><th>유학생 앰버서더</th><td>모국어 후기와 링크 공유, 질문에 모국어로 답하기</td></tr><tr><th>지역 기업</th><td>상품 공급</td></tr></table></div>
+</section>
+
+<!-- 남도 체험 -->
+<section id="s-namdo">
+<div class="sechead top"><p class="eyebrow">Global Namdo Experience</p><h2>남도 체험 연결</h2></div>
+<p class="lead">유학생이 산지와 상권을 직접 찾아가 소비하고 알립니다. 모국어 콘텐츠의 QR에서 상품 구매와 체험 예약을 함께 연결합니다.</p>
+<div class="grid3" id="namdo"></div>
+<p class="note">모두 후보지이며 협의 전입니다. 별도 관광사업이 아니라 농식품 마케팅에 현장 소비를 결합하는 방식입니다.</p>
+</section>
+
 <!-- 해외 -->
 <section id="s-global">
-<p class="eyebrow">Phase 2 Global</p><br><span class="plan">2027 상반기 계획, 아직 작동 기능 아님</span>
+<p class="eyebrow">Phase 3 Global</p><br><span class="plan">2027 하반기 이후 계획, 아직 작동 기능 아님</span>
 <h2>해외 현지 검증</h2>
-<p class="lead">전남 지역 실증에서 고친 제품을 목표 국가 소비자에게 소량 보내 다시 맛보게 합니다. 국내 외국인 반응은 해외 수요를 대표하지 않기 때문입니다.</p>
+<p class="lead">국내 외국인 시장에서 검증한 상품을 유학생 고국 네트워크를 통해 현지 소비자에게 소량 보내 다시 맛보게 합니다. 국내 외국인 반응은 해외 수요를 대표하지 않기 때문입니다.</p>
 <div class="grid2">
 <div class="ph" style="aspect-ratio:4/3"><img src="img/ship.jpg" alt="유자청 샘플을 해외 발송용 상자에 포장하는 모습"><span class="tag">연출 이미지</span></div>
 <div class="ph" style="aspect-ratio:4/3"><img src="img/abroad.jpg" alt="해외 마트에서 유자차를 시식하는 소비자"><span class="tag">연출 이미지 (실제 해외 실증 전)</span></div>
@@ -305,13 +381,13 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <div class="step"><b>현지 파트너</b>시식 운영과 판매처 연결이 가능한 협력처</div>
 </div>
 <div class="card sim"><h3>해외 검증 시뮬레이션 <span class="pill">모든 수치 가상, 2027 계획 시연</span></h3>
-<p class="note" style="margin:0 0 14px">목표국은 미국이며, 베트남과 일본은 비교용입니다. 국가를 고르면 샘플 발송부터 개선 권고까지 순서대로 보여 줍니다. 전남 1차 기준은 응답 120명, 고흥 유자청 500g입니다.</p>
-<div class="langs" id="simc"><button data-c="us" class="on">미국 (목표국)</button><button data-c="vn">베트남 (비교)</button><button data-c="jp">일본 (비교)</button></div>
+<p class="note" style="margin:0 0 14px">유학생이 많은 중국, 우즈베키스탄, 베트남을 우선 후보로 두고, 미국은 후속 확장 국가입니다. 국가를 고르면 샘플 발송부터 개선 권고까지 순서대로 보여 줍니다. 전남 1차 기준은 응답 120명, 고흥 유자청 500g입니다.</p>
+<div class="langs" id="simc"><button data-c="cn" class="on">중국</button><button data-c="uz">우즈베키스탄</button><button data-c="vn">베트남</button><button data-c="us">미국 (후속)</button></div>
 <button class="btn y" id="simrun">시뮬레이션 실행</button>
 <div id="simout" style="margin-top:20px"></div></div>
 </section>
 </main>
-<footer>K-AGRI TASTE LOOP 시연판 | 사진은 모두 생성형 AI로 만든 연출 이미지입니다.</footer>
+<footer>K-AGRI GLOBAL LOOP 시연판 (시식 검증 모듈 TASTE LOOP) | 사진은 모두 생성형 AI로 만든 연출 이미지입니다.</footer>
 
 <script>
 const S={get(k,d){try{return JSON.parse(localStorage.getItem('tl_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('tl_'+k,JSON.stringify(v))}catch(e){}}};
@@ -322,11 +398,11 @@ const $=s=>document.querySelector(s),esc=t=>String(t??'').replace(/[&<>"]/g,c=>(
 const won=n=>Number(n||0).toLocaleString('ko-KR')+'원';
 
 /* 라우팅 */
-const views=['intro','company','survey','coupon','store','report','global'];
+const views=['intro','taster','company','survey','coupon','store','report','community','namdo','global'];
 function route(){let h=location.hash.slice(1);if(!views.includes(h))h='intro';
 views.forEach(v=>$('#s-'+v).classList.toggle('on',v===h));
 document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
-({company:renderCompany,survey:renderSurvey,store:renderStore,report:renderReport}[h]||(()=>{}))();window.scrollTo(0,0)}
+({taster:renderTaster,company:renderCompany,survey:renderSurvey,store:renderStore,report:renderReport,community:renderCommunity,namdo:renderNamdo}[h]||(()=>{}))();window.scrollTo(0,0)}
 addEventListener('hashchange',route);
 
 /* 제품 등록 */
@@ -342,13 +418,14 @@ const file=f.photo.files[0];if(file){photo=await new Promise(r=>{const fr=new Fi
 const p={id:'p'+Date.now(),name:f.name.value,price:+f.price.value,size:f.size.value,ing:f.ing.value,allergy:f.allergy.value||'없음',photo:''};
 products.push(p);curPid=p.id;S.set('cur',curPid);save();f.reset();renderCompany()};
 
-/* 설문 (5개 언어) */
+/* 설문 (6개 언어) */
 const T={
 ko:{n:'한국어',h:'시식 설문',sub:'3분이면 끝나요. 솔직하게 답해 주세요.',al:'알레르기 성분',nat:'국적',age:'연령대',taste:'맛은 어땠나요?',tex:'식감은 어땠나요?',pack:'포장은 마음에 드나요?',price:'가격이 부담되나요?',pr:['부담 없음','조금 부담','많이 부담'],buy:'사고 싶은가요?',lo:'전혀 아니다',hi:'매우 그렇다',free:'고칠 점이나 하고 싶은 말',agree:'국적과 연령대를 익명 통계로 쓰는 데 동의합니다',send:'제출하고 쿠폰 받기',ages:['10대','20대','30대','40대','50대 이상'],cp:'쿠폰이 나왔어요',cpd:'인근 참여 점포에서 이 화면을 보여주세요',cpo:'10% 할인'},
 en:{n:'English',h:'Tasting Survey',sub:'Takes 3 minutes. Please be honest.',al:'Allergens',nat:'Nationality',age:'Age group',taste:'How was the taste?',tex:'How was the texture?',pack:'Do you like the packaging?',price:'Is the price a burden?',pr:['Not at all','A little','A lot'],buy:'Would you buy it?',lo:'Not at all',hi:'Definitely',free:'What should be improved?',agree:'I agree to anonymous use of my nationality and age group',send:'Submit and get coupon',ages:['Teens','20s','30s','40s','50+'],cp:'Here is your coupon',cpd:'Show this screen at a nearby partner shop',cpo:'10% OFF'},
 ja:{n:'日本語',h:'試食アンケート',sub:'3分で終わります。率直にお答えください。',al:'アレルギー成分',nat:'国籍',age:'年代',taste:'味はいかがでしたか？',tex:'食感はいかがでしたか？',pack:'パッケージは気に入りましたか？',price:'価格は負担ですか？',pr:['負担なし','少し負担','かなり負担'],buy:'買いたいですか？',lo:'全くない',hi:'とてもある',free:'改善点やご意見',agree:'国籍と年代を匿名の統計に使うことに同意します',send:'送信してクーポンを受け取る',ages:['10代','20代','30代','40代','50代以上'],cp:'クーポンです',cpd:'近くの参加店でこの画面を見せてください',cpo:'10%割引'},
 zh:{n:'中文',h:'试吃问卷',sub:'只需3分钟，请如实作答。',al:'过敏成分',nat:'国籍',age:'年龄段',taste:'味道怎么样？',tex:'口感怎么样？',pack:'喜欢包装吗？',price:'价格有负担吗？',pr:['没有负担','有点负担','负担很大'],buy:'想购买吗？',lo:'完全不想',hi:'非常想',free:'需要改进的地方',agree:'同意以匿名方式统计国籍和年龄段',send:'提交并领取优惠券',ages:['10多岁','20多岁','30多岁','40多岁','50岁以上'],cp:'这是您的优惠券',cpd:'请在附近合作店铺出示此页面',cpo:'九折'},
-vi:{n:'Tiếng Việt',h:'Khảo sát nếm thử',sub:'Chỉ mất 3 phút. Hãy trả lời thật lòng.',al:'Thành phần dị ứng',nat:'Quốc tịch',age:'Độ tuổi',taste:'Hương vị thế nào?',tex:'Kết cấu thế nào?',pack:'Bạn có thích bao bì không?',price:'Giá có gây gánh nặng không?',pr:['Không','Hơi đắt','Rất đắt'],buy:'Bạn có muốn mua không?',lo:'Hoàn toàn không',hi:'Rất muốn',free:'Điều cần cải thiện',agree:'Tôi đồng ý cho dùng quốc tịch và độ tuổi ẩn danh',send:'Gửi và nhận phiếu giảm giá',ages:['Thiếu niên','20-29','30-39','40-49','50+'],cp:'Phiếu giảm giá của bạn',cpd:'Hãy đưa màn hình này tại cửa hàng đối tác gần đó',cpo:'Giảm 10%'}};
+vi:{n:'Tiếng Việt',h:'Khảo sát nếm thử',sub:'Chỉ mất 3 phút. Hãy trả lời thật lòng.',al:'Thành phần dị ứng',nat:'Quốc tịch',age:'Độ tuổi',taste:'Hương vị thế nào?',tex:'Kết cấu thế nào?',pack:'Bạn có thích bao bì không?',price:'Giá có gây gánh nặng không?',pr:['Không','Hơi đắt','Rất đắt'],buy:'Bạn có muốn mua không?',lo:'Hoàn toàn không',hi:'Rất muốn',free:'Điều cần cải thiện',agree:'Tôi đồng ý cho dùng quốc tịch và độ tuổi ẩn danh',send:'Gửi và nhận phiếu giảm giá',ages:['Thiếu niên','20-29','30-39','40-49','50+'],cp:'Phiếu giảm giá của bạn',cpd:'Hãy đưa màn hình này tại cửa hàng đối tác gần đó',cpo:'Giảm 10%'},
+uz:{n:"O'zbekcha",h:"Tatib ko'rish so'rovnomasi",sub:"3 daqiqa vaqt oladi. Iltimos, samimiy javob bering.",al:"Allergenlar",nat:"Fuqarolik",age:"Yosh guruhi",taste:"Ta'mi qanday edi?",tex:"Tuzilishi qanday edi?",pack:"Qadoq yoqdimi?",price:"Narxi qimmatmi?",pr:["Yo'q","Biroz","Juda"],buy:"Sotib olishni xohlaysizmi?",lo:"Umuman yo'q",hi:"Albatta",free:"Nimani yaxshilash kerak?",agree:"Fuqaroligim va yoshim anonim statistikada ishlatilishiga roziman",send:"Yuborish va kupon olish",ages:["O'smir","20-29","30-39","40-49","50+"],cp:"Sizning kuponingiz",cpd:"Ushbu ekranni yaqin hamkor do'konda ko'rsating",cpo:"10% chegirma"}};
 const NAT=['Korea','Vietnam','China','Japan','USA','Uzbekistan','Mongolia','Indonesia','Other'];
 let lang=S.get('lang','ko'),ans={};
 function renderSurvey(){const t=T[lang],p=products.find(x=>x.id===curPid)||products[0];
@@ -368,8 +445,9 @@ if(['taste','tex','pack','price','buy'].some(k=>ans[k]===undefined)){$('#smsg').
 const code='TL-'+Math.random().toString(36).slice(2,6).toUpperCase();
 responses.push({pid:curPid,lang,nat:f.nat.value,age:+f.age.value,...ans,free:f.free.value.trim(),code,t:Date.now(),demo:false});
 coupons.push({code,pid:curPid,used:false});save();ans={};
+let tadd='';if(taster){taster.surveys++;saveT();tadd=`<p class="pill" style="font-size:14px">테이스터 활동 +1 (누적 ${taster.surveys}건)</p>`}
 const t=T[lang],p=products.find(x=>x.id===curPid)||products[0];
-$('#cbox').innerHTML=`<p class="note" style="margin:0">${esc(p.name)}</p><h2>${t.cp}</h2><div class="code">${code}</div><div class="pill" style="font-size:15px">${t.cpo}</div><p class="note">${t.cpd}</p><a class="btn sm w" href="#store">점포 화면으로 (시연)</a>`;
+$('#cbox').innerHTML=`<p class="note" style="margin:0">${esc(p.name)}</p><h2>${t.cp}</h2><div class="code">${code}</div><div class="pill" style="font-size:15px">${t.cpo}</div><p class="note">${t.cpd}</p>${tadd}<a class="btn sm w" href="#store">점포 화면으로 (시연)</a>`;
 location.hash='coupon'};
 
 /* 점포 */
@@ -380,7 +458,7 @@ if(!c){m.className='ng';m.textContent='없는 쿠폰 번호입니다'}else if(c.
 else{c.used=true;c.amount=+f.amount.value||0;c.shop=f.shop.value;c.t=Date.now();save();m.className='ok';m.textContent='사용 처리했습니다';f.reset();renderStore()}};
 
 /* 리포트 */
-const KW={맛:['맛','달','시','쓴','taste','sweet','sour','bitter','味','甘','酸','苦','vị','ngọt','chua'],식감:['식감','건더기','texture','chewy','食感','口感','kết cấu'],포장:['포장','병','용기','package','bottle','jar','パッケージ','包装','瓶','bao bì'],가격:['가격','비싸','price','expensive','価格','高い','价格','贵','giá','đắt']};
+const KW={맛:['맛','달','시','쓴','taste','sweet','sour','bitter','味','甘','酸','苦','vị','ngọt','chua','shirin','nordon'],식감:['식감','건더기','texture','chewy','食感','口感','kết cấu'],포장:['포장','병','용기','package','bottle','jar','パッケージ','包装','瓶','bao bì'],가격:['가격','비싸','price','expensive','価格','高い','价格','贵','giá','đắt','narx','qimmat']};
 function renderReport(){const sel=$('#rp');sel.innerHTML=products.map(p=>`<option value="${p.id}" ${p.id===curPid?'selected':''}>${esc(p.name)}</option>`).join('');
 sel.onchange=()=>{curPid=sel.value;S.set('cur',curPid);renderReport()};
 const rs=responses.filter(r=>r.pid===curPid),n=rs.length,b=$('#rbody');
@@ -420,10 +498,10 @@ if(top)out.push(['해외 검증 후보국',top[0]+' 응답자 맛 평균 '+top[1
 if(!out.length)out.push(['현재 유지','큰 개선 신호 없음','응답을 더 모아 같은 기준으로 재확인']);
 return `<div class="card ai" style="margin-top:20px"><h3>AI 제품 개선 제안 <span class="pill">규칙 기반 시연</span></h3><p class="note" style="margin:0 0 14px">설문과 구매 데이터에서 근거를 찾아 개선안을 제시합니다. 실서비스에서는 AI가 자유 의견까지 분석하고 사람이 검토합니다.</p>${out.map(([t,e,d])=>`<div class="sug"><b>${t}</b><span class="ev">근거: ${e}</span><p>${d}</p></div>`).join('')}</div>`}
 const GJ={n:120,taste:82,intent:61,buy:25,price:35,sweet:18};
-const CN={vn:{name:'베트남',city:'하노이',n:30,taste:74,intent:48,price:52,sweet:38,partner:'하노이 한인마트 1곳 (협의 예정)'},
+const CN={cn:{name:'중국',city:'상하이',n:30,taste:77,intent:47,price:41,sweet:24,partner:'유학생 고국 네트워크 (앰버서더 지인, 협의 예정)'},uz:{name:'우즈베키스탄',city:'타슈켄트',n:25,taste:72,intent:44,price:55,sweet:30,partner:'유학생 고국 네트워크 (앰버서더 지인, 협의 예정)'},vn:{name:'베트남',city:'하노이',n:30,taste:74,intent:48,price:52,sweet:38,partner:'유학생 고국 네트워크 (앰버서더 지인, 협의 예정)'},
 us:{name:'미국',city:'미국 현지',n:25,taste:68,intent:40,price:44,sweet:52,partner:'현지 협력 거점 1곳 (지인 네트워크, 협의 예정)'},
-jp:{name:'일본',city:'오사카',n:28,taste:79,intent:45,price:39,sweet:21,partner:'오사카 식품 셀렉트숍 1곳 (협의 예정)'}};
-let simC='us';document.querySelectorAll('#simc button').forEach(b=>b.onclick=()=>{simC=b.dataset.c;document.querySelectorAll('#simc button').forEach(x=>x.classList.toggle('on',x===b));$('#simout').innerHTML=''});
+};
+let simC='cn';document.querySelectorAll('#simc button').forEach(b=>b.onclick=()=>{simC=b.dataset.c;document.querySelectorAll('#simc button').forEach(x=>x.classList.toggle('on',x===b));$('#simout').innerHTML=''});
 $('#simrun').onclick=()=>{const c=CN[simC],o=$('#simout');
 const rec=[];const dp=c.price-GJ.price,ds=c.sweet-GJ.sweet;
 if(dp>=5)rec.push(`${c.name} 응답자의 가격 부담 비율이 전남 1차보다 <b>${dp}%p</b> 높습니다. 500g 제품 외에 250g 소용량의 가격 수용성을 추가 검증할 것을 제안합니다.`);
@@ -444,6 +522,41 @@ responses.push({pid:curPid,lang:'en',nat:NAT[i%8],age:1+(i%3),taste,tex:3+(i%3),
 coupons.push({code,pid:curPid,used,amount:used?12000:0,shop:'실증 후보지 전통시장 A점포'})}
 save();renderReport()};
 $('#reset').onclick=()=>{responses=responses.filter(r=>r.pid!==curPid);save();renderReport()};
+
+/* 유학생 테이스터 */
+let taster=S.get('taster',null);const saveT=()=>S.set('taster',taster);
+const LV=[['LEVEL 01','TASTER','학기 100명','시식, 모국어 QR 설문','회당 5천~1만 원 참여 사례'],['LEVEL 02','CREATOR','학기 20명','모국어 리뷰, 숏폼 제작','건당 3만~10만 원 제작비'],['LEVEL 03','AMBASSADOR','국가별 2명, 6명','국가별 커뮤니티 공유','활동비와 적법한 성과 보상'],['LEVEL 04','GLOBAL TALENT','연 2~3명','지역 기업 인턴 추천','기업 근로계약에 따른 급여']];
+function tLevel(t){if(!t)return -1;if(t.contents>=5&&t.shares>=5)return 3;if(t.contents>=3)return 2;if(t.surveys>=3)return 1;return 0}
+function renderTaster(){const L=tLevel(taster);
+$('#ladder').innerHTML=LV.map((x,i)=>`<div class="lv ${i===L?'on':''}"><i>${x[0]}</i><b>${x[1]}</b><div class="cnt">${x[2]}</div><p><b style="font-size:14px;display:inline;color:var(--ink)">${x[3]}</b><br>보상: ${x[4]}</p></div>`).join('');
+const P=$('#tport');if(!taster){P.innerHTML='<h3>나의 활동 포트폴리오</h3><div class="empty">등록하면 활동 기록과 단계가 여기에 표시됩니다.</div>';return}
+const t=taster,need=[[3,'설문 3건이면 크리에이터 지원 가능'],[3,'콘텐츠 3건이면 앰버서더 후보'],[5,'콘텐츠 5건과 공유 5건이면 인턴 추천 후보'],[0,'인턴 추천 후보입니다']][L];
+const prog=L===0?t.surveys/3:L===1?t.contents/3:L===2?Math.min(t.contents/5,t.shares/5):1;
+const paid=t.permit==='yes',rw=t.surveys*7000+(paid?t.contents*50000:0);
+P.innerHTML=`<h3>${esc(t.name)} <span class="pill">${esc(t.nat)}</span> <span class="pill">${LV[L][1]}</span></h3><p class="note" style="margin:0">${esc(t.major||'')}</p>
+<div class="bar2"><i style="width:${Math.round(Math.min(prog,1)*100)}%"></i></div><p class="note" style="margin:0">다음 단계: ${need[1]}</p>
+<table style="margin-top:12px"><tr><td>시식 설문</td><td>${t.surveys}건</td></tr><tr><td>콘텐츠 제작</td><td>${t.contents}건</td></tr><tr><td>커뮤니티 공유</td><td>${t.shares}건</td></tr><tr><td>예상 보상 <span class="pill">예시</span></td><td>${won(rw)}${paid?'':'<br><span class="note">콘텐츠 보상은 허가 확인 후 지급</span>'}</td></tr></table>
+<div class="btns" style="margin-top:12px"><a class="btn sm" href="#survey">시식 설문 하기</a><button class="btn sm w" id="tc">콘텐츠 제출 (시연)</button><button class="btn sm w" id="ts">커뮤니티 공유 기록 (시연)</button><button class="btn sm w" id="tcert">활동 인증서</button><button class="btn sm w" id="tout">등록 해제</button></div><div id="certbox"></div>`;
+$('#tc').onclick=()=>{t.contents++;saveT();renderTaster()};$('#ts').onclick=()=>{t.shares++;saveT();renderTaster()};
+$('#tout').onclick=()=>{taster=null;saveT();renderTaster()};
+$('#tcert').onclick=()=>{$('#certbox').innerHTML=t.surveys>=3?`<div class="cert"><p class="eyebrow">K-AGRI GLOBAL LOOP</p><h3 style="margin:4px 0">활동 인증서 (시연)</h3><p style="margin:8px 0">${esc(t.name)} 님은 전남 농식품 글로벌 테이스터로서<br>시식 평가 ${t.surveys}건, 콘텐츠 ${t.contents}건, 커뮤니티 공유 ${t.shares}건에 참여했습니다.</p><p class="note" style="margin:0">${new Date().toLocaleDateString('ko-KR')} | 대학 비교과 프로그램 연계는 협의 예정</p></div>`:'<p class="ng">시식 설문 3건 이상이면 인증서를 받을 수 있습니다.</p>'}}
+$('#tform').onsubmit=e=>{e.preventDefault();const f=e.target;taster={name:f.name.value.trim(),nat:f.nat.value,major:f.major.value.trim(),permit:f.permit.value,surveys:0,contents:0,shares:0,act:[f.a1.checked,f.a2.checked,f.a3.checked]};saveT();f.reset();renderTaster()};
+
+/* 공동구매 */
+let orders=S.get('orders',[]);const GOAL=20;
+function renderCommunity(){const sel=$('#gpid');sel.innerHTML=products.map(p=>`<option value="${p.id}" ${p.id===curPid?'selected':''}>${esc(p.name)} ${esc(p.size)}</option>`).join('');
+const d=()=>{const p=products.find(x=>x.id===sel.value)||products[0];$('#gdesc').innerHTML=`<p style="margin:8px 0">${esc(p.name)} | ${won(Math.round(p.price*0.9))} <span class="pill">공동구매 10% 할인</span></p><p class="note" style="margin:0">中文: 来自全南的${esc(p.name)}，留学生试吃好评 | O'zbekcha: Jeonnamdan ${esc(p.name)}, talabalar sinab ko'rgan | Tiếng Việt: ${esc(p.name)} từ Jeonnam, du học sinh đã nếm thử</p>`};sel.onchange=d;d();
+const by={};orders.forEach(o=>{by[o.pid]=(by[o.pid]||0)+o.qty});
+$('#gstat').innerHTML=products.map(p=>{const n=by[p.id]||0;return `<p style="margin:12px 0 0"><b>${esc(p.name)}</b> <span class="note">${n} / ${GOAL}개</span></p><div class="bar2"><i style="width:${Math.min(100,n/GOAL*100)}%"></i></div>`}).join('')+
+`<p class="note">채널별: ${['위챗','텔레그램','잘로'].map(c=>c+' '+orders.filter(o=>o.ch.startsWith(c)).reduce((a,o)=>a+o.qty,0)+'개').join(', ')}</p><p class="note">목표 수량에 도달하면 산지에서 한 번에 받아 배송비를 줄입니다.</p>`}
+$('#gform').onsubmit=e=>{e.preventDefault();const f=e.target;orders.push({pid:f.pid.value,ch:f.ch.value,qty:+f.qty.value||1,how:f.how.value,t:Date.now()});S.set('orders',orders);
+if(taster){taster.shares++;saveT()}$('#gmsg').textContent='주문을 기록했습니다'+(taster?' (앰버서더 공유 실적 +1)':'');renderCommunity()};
+
+/* 남도 체험 */
+const NAMDO=[['해남','농가 수확 체험','고구마, 쌀 산지 방문과 농가 직구매'],['보성','녹차밭 체험','다국어 녹차 콘텐츠 촬영과 녹차 구매'],['고흥','유자 농가 체험','유자 가공식품 시식과 특산물 구매'],['완도','해조류 식문화','해조류 요리 체험과 수산 가공식품 소비'],['담양','전통시장 투어','로컬푸드 투어와 골목상권 소비']];
+let books=S.get('books',{});
+function renderNamdo(){$('#namdo').innerHTML=NAMDO.map(([r,t,d])=>`<div class="card feature"><p class="eyebrow">${r}</p><h3>${t}</h3><p class="note">${d}</p><p class="note" style="margin:0">신청 ${books[r]||0}명 <span class="pill">후보지</span></p><button class="btn sm w" data-bk="${r}" style="margin-top:10px">체험 신청 (시연)</button></div>`).join('');
+document.querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>{books[b.dataset.bk]=(books[b.dataset.bk]||0)+1;S.set('books',books);renderNamdo()})}
 route();
 </script>
 </body>
