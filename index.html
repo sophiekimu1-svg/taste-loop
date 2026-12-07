@@ -163,6 +163,23 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:v
 .lad-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;align-items:end;margin-bottom:24px}.lad-wrap p{margin:0;color:#4a524c;line-height:1.7}
 .subnav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.subnav a{font-size:14px;padding:6px 12px;border:1px solid #ddd8cc;border-radius:4px;color:#1d2a22;text-decoration:none}.subnav a:hover{background:#f6f2e8}
 @media(max-width:860px){.struct,.steps4,.ladder4{grid-template-columns:1fr 1fr}.struct{grid-template-columns:1fr}.struct>div{border-right:0;border-bottom:1px solid #ddd8cc}.lad-wrap{grid-template-columns:1fr;gap:10px}.steps4 a:nth-child(2),.ladder4 div:nth-child(2){border-right:0}.steps4 a,.ladder4 div{border-bottom:1px solid #ddd8cc}.h4 .photo{aspect-ratio:4/3}}
+
+/* Global Loop editorial landing */
+.gl-home{font-family:Pretendard,system-ui,sans-serif;color:#233b31;max-width:1060px;margin:0 auto;word-break:keep-all}
+.gl-hero{display:grid;grid-template-columns:1fr 1.03fr;gap:42px;align-items:center;padding:22px 0 36px}
+.gl-kicker{font-size:11px;font-weight:700;letter-spacing:.11em;color:#63786b;margin:0 0 14px}
+.gl-copy h1{font-size:clamp(36px,4.6vw,58px);line-height:1.12;letter-spacing:-.05em;font-weight:790;margin:0 0 20px;color:#224d39}
+.gl-lead{font-size:17px;line-height:1.72;color:#515c54;margin:0 0 25px;max-width:470px}
+.gl-actions{display:flex;flex-wrap:wrap;gap:10px}.gl-actions a{font-size:14px;font-weight:650;text-decoration:none;padding:12px 18px;border:1px solid #28533f;border-radius:3px}.gl-primary{background:#28533f;color:white}.gl-secondary{background:transparent;color:#28533f}
+.gl-photo{margin:0;position:relative;overflow:hidden;aspect-ratio:1.45;background:#e6e7de}.gl-photo img{width:100%;height:100%;object-fit:cover;display:block}.gl-photo figcaption{position:absolute;bottom:0;right:0;padding:4px 8px;background:#f9f8f0;color:#556256;font-size:10px}
+.gl-model,.gl-process{border-top:1px solid #d7dcd1;padding:28px 0 24px}.gl-heading{margin-bottom:20px}.gl-heading .gl-kicker{margin-bottom:5px}.gl-heading h2{font-size:clamp(24px,3vw,32px);font-weight:730;line-height:1.25;letter-spacing:-.035em;margin:0}
+.gl-inputs{display:grid;grid-template-columns:1fr 1fr;gap:12px}.gl-inputs>div{background:#e9ede4;border:1px solid #d9ded3;padding:16px 20px;text-align:center}.gl-inputs h3,.gl-outcomes h3{font-size:19px;letter-spacing:-.025em;margin:2px 0 4px}.gl-inputs p,.gl-outcomes p{font-size:13px;color:#536358;margin:0}.gl-inputs .gl-overline{font-size:11px;font-weight:700;color:#53705d}
+.gl-connector{height:18px;width:50%;margin:0 auto;border-left:1px solid #a2b0a3;border-right:1px solid #a2b0a3;border-bottom:1px solid #a2b0a3;position:relative}.gl-connector:after{content:"";position:absolute;left:50%;bottom:-11px;height:11px;border-left:1px solid #a2b0a3}
+.gl-core{margin-top:10px;background:#28533f;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 24px}.gl-core p{font-size:10px;letter-spacing:.12em;color:#d6e2d8;margin:0}.gl-core h3{font-size:21px;letter-spacing:-.025em;margin:2px 0 0}.gl-core span{font-size:14px;color:#f0f3ed}
+.gl-output-line{height:16px;width:1px;background:#a2b0a3;margin:auto}.gl-outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.gl-outcomes>div{padding:15px 10px;text-align:center;border:1px solid #d9ded3;background:#f7f7f0}
+.gl-steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #d7dcd1;border-bottom:1px solid #d7dcd1}.gl-steps a{padding:17px 14px;display:block;text-decoration:none;border-right:1px solid #d7dcd1;color:#253e32}.gl-steps a:last-child{border:0}.gl-steps a:hover{background:#e8ede4}.gl-steps small{color:#6c8473;font-size:12px;font-weight:700}.gl-steps h3{font-size:18px;letter-spacing:-.02em;margin:5px 0}.gl-steps p{font-size:13px;color:#566459;margin:0 0 9px}.gl-steps span{font-size:12px;text-decoration:underline;text-underline-offset:3px;color:#28533f}
+.gl-more{display:flex;gap:20px;flex-wrap:wrap;padding-top:16px;font-size:14px;font-weight:650}.gl-more a{text-underline-offset:4px}.gl-disclaimer{font-size:12px;line-height:1.6;color:#6b766d;margin:10px 0 0}
+@media(max-width:700px){.gl-hero{grid-template-columns:1fr;gap:22px;padding:8px 0 25px}.gl-copy h1{font-size:38px}.gl-lead{font-size:16px;margin-bottom:18px}.gl-photo{aspect-ratio:1.85}.gl-model,.gl-process{padding:23px 0}.gl-inputs>div{padding:12px 6px}.gl-inputs h3,.gl-outcomes h3{font-size:16px}.gl-inputs p,.gl-outcomes p{font-size:12px}.gl-core{flex-direction:column;align-items:flex-start;gap:5px;padding:16px}.gl-core h3{font-size:19px}.gl-core span{font-size:12px}.gl-outcomes{gap:5px}.gl-outcomes>div{padding:12px 3px}.gl-steps{grid-template-columns:repeat(2,1fr)}.gl-steps a:nth-child(2){border-right:0}.gl-steps a:nth-child(-n+2){border-bottom:1px solid #d7dcd1}}
 </style>
 <style>
 :root{--ink:#0c0c0d;--sub:#6e6e73;--line:#e8e8ea;--paper:#ffffff;--soft:#f5f5f7;--yuja:#f2a516;--yuja-d:#b97500;--green:#2f6b4a;--red:#b5483a}
@@ -269,32 +286,39 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <main>
 <!-- 1 소개 -->
 <section id="s-intro">
-<div class="h4">
-<h1>전남 농식품에<br>새로운 고객을.</h1>
-<p class="def">전남대 유학생과 지역 외국인을 연결하는 <b>농식품 소비자 조사와 AI 글로벌 마케팅</b> 플랫폼입니다.</p>
-<div class="btns"><a class="btn y" href="#company">기업 서비스</a><a class="btn w" href="#taster">유학생 참여</a></div>
-<div class="photo"><img src="img/hero_people.jpg" alt="여러 나라 유학생들이 전남 농식품을 시식하는 모습"><span class="tag">연출 이미지</span></div>
+<div class="gl-home">
+  <div class="gl-hero">
+    <div class="gl-copy">
+      <p class="gl-kicker">JEONNAM / LOCAL FOOD &amp; GLOBAL TALENT</p>
+      <h1>전남 농식품에<br>새로운 고객을.</h1>
+      <p class="gl-lead">전남대 유학생과 지역 외국인의 소비자 경험을 바탕으로, 지역 농식품 기업의 <strong>상품 검증과 다국어 마케팅, 판매</strong>를 돕습니다.</p>
+      <div class="gl-actions"><a class="gl-primary" href="#company">기업 서비스 체험</a><a class="gl-secondary" href="#taster">유학생 참여</a></div>
+    </div>
+    <figure class="gl-photo"><img src="img/hero_people.jpg" alt="외국인 학생들의 지역 농식품 시식 체험"><figcaption>서비스 콘셉트 / 연출 이미지</figcaption></figure>
+  </div>
+  <div class="gl-model">
+    <div class="gl-heading"><p class="gl-kicker">SERVICE MODEL</p><h2>지역의 상품과 글로벌 인재를 연결합니다.</h2></div>
+    <div class="gl-inputs">
+      <div><p class="gl-overline">지역기업</p><h3>전남 농식품</h3><p>상품 제공 / 신규 고객 발굴</p></div>
+      <div><p class="gl-overline">글로벌 인재</p><h3>전남대 유학생</h3><p>시식 평가 / 모국어 콘텐츠</p></div>
+    </div>
+    <div class="gl-connector" aria-hidden="true"></div>
+    <div class="gl-core"><div><p>MARKET LAB</p><h3>K-AGRI GLOBAL LOOP</h3></div><span>소비자 조사 / AI 분석 / 다국어 마케팅</span></div>
+    <div class="gl-output-line" aria-hidden="true"></div>
+    <div class="gl-outcomes"><div><h3>농식품 판매</h3><p>공동구매와 재구매</p></div><div><h3>지역 관광</h3><p>농가 체험과 상권 소비</p></div><div><h3>인재 성장</h3><p>실무 경력과 인턴 연계</p></div></div>
+  </div>
+  <div class="gl-process">
+    <div class="gl-heading"><p class="gl-kicker">TRY THE SERVICE</p><h2>서비스를 직접 체험해 보세요.</h2></div>
+    <div class="gl-steps">
+      <a href="#company"><small>01</small><h3>상품 등록</h3><p>제품 정보와 시식 QR</p><span>체험하기</span></a>
+      <a href="#survey"><small>02</small><h3>소비자 평가</h3><p>시식 및 모국어 설문</p><span>체험하기</span></a>
+      <a href="#report"><small>03</small><h3>시장 분석</h3><p>소비자 반응과 개선점</p><span>체험하기</span></a>
+      <a href="#community"><small>04</small><h3>구매 연결</h3><p>외국인 공동구매</p><span>체험하기</span></a>
+    </div>
+    <div class="gl-more"><a href="#namdo">남도 농가 및 관광 체험</a><a href="#taster">유학생 성장 프로그램</a></div>
+  </div>
+  <p class="gl-disclaimer">작동 시연판 / 대학 및 기업 협력은 제안 단계입니다. 기록은 현재 브라우저에 저장되며, 실제 결제와 공유 DB, AI API 연동은 후속 개발 대상입니다.</p>
 </div>
-
-<div class="sec4"><p class="lab">핵심 사업 구조</p><h2>기업은 고객을 얻고, 유학생은 경력을 얻습니다</h2>
-<div class="struct">
-<div><p class="who">고객</p><h3>전남 농식품 기업</h3><p>상품을 맡기고, 외국인 소비자 반응과 개선안, 새로운 판로를 얻습니다.</p></div>
-<div class="core"><p class="who">플랫폼</p><h3>K-AGRI GLOBAL LOOP</h3><p>QR 시식 조사, AI 소비자 분석, 다국어 마케팅, 공동구매와 산지 체험 연결을 운영합니다.</p></div>
-<div><p class="who">참여자</p><h3>유학생과 지역 외국인</h3><p>맛보고 평가하고 알리며, 활동 보상과 실무 경력을 얻습니다.</p></div>
-</div></div>
-
-<div class="sec4"><p class="lab">서비스 이용 방법</p><h2>네 단계로 운영됩니다</h2>
-<div class="steps4">
-<a href="#company"><small>01</small><b>상품 등록</b><span>지역 기업이 농식품을 등록하고 시식 QR을 받습니다</span></a>
-<a href="#survey"><small>02</small><b>소비자 검증</b><span>유학생이 시식하고 모국어로 평가합니다</span></a>
-<a href="#report"><small>03</small><b>글로벌 마케팅</b><span>AI가 반응을 분석하고 다국어 콘텐츠를 만듭니다</span></a>
-<a href="#community"><small>04</small><b>지역소비 연결</b><span>공동구매, 농가 체험, 주변 상권 방문으로 이어집니다</span></a>
-</div></div>
-
-<div class="sec4"><div class="lad-wrap"><div><p class="lab">유학생 성장 프로그램</p><h2 style="margin:0">경험이 경력이 되는<br>성장 사다리</h2></div><p>시식 평가로 시작해 콘텐츠 제작, 커뮤니티 마케팅을 거쳐 지역 기업 인턴으로 이어집니다. 유급 활동은 학교 확인과 출입국 허가 범위 안에서만 운영합니다.</p></div>
-<div class="ladder4"><div><small>TASTER</small><b>시식 평가</b><span>모국어 QR 설문</span></div><div><small>CREATOR</small><b>콘텐츠</b><span>모국어 후기와 숏폼</span></div><div><small>AMBASSADOR</small><b>마케팅</b><span>국가별 커뮤니티 안내</span></div><div><small>TALENT</small><b>인턴 연계</b><span>지역 기업 추천</span></div></div>
-<div class="btns" style="margin-top:22px"><a class="btn w" href="#taster">성장 프로그램 보기</a></div>
-<p class="note" style="margin-top:56px">작동 시연판입니다. 기록은 지금 쓰는 브라우저에만 저장되며, 실제 결제와 공유 데이터베이스는 후속 개발 대상입니다.</p></div>
 </section>
 
 <!-- 2 제품 등록 -->
