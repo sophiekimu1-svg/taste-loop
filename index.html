@@ -240,11 +240,12 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <div class="card feature"><h3>지역에게</h3><p class="note" style="margin:0">외국인 공동구매와 산지 체험으로 농식품 구매와 상권 방문이 늘어납니다.</p></div>
 </div>
 
-<div class="sechead"><p class="eyebrow">05 For companies</p><h2>기업 패키지</h2><p class="note" style="margin:0">제안 가격입니다. 제품 원가, 배송비, 광고 매체비는 별도이며 실증 기간에 지불 의향을 확인해 조정합니다. 매출의 약 30%는 유학생 보상으로 씁니다.</p></div>
-<div class="grid3">
-<div class="card pkg"><p class="eyebrow">BASIC</p><div class="price">50만 원</div><h3 style="margin:0">시장성 검증</h3><ul><li>소비자 평가 50건</li><li>국가별 분석 리포트</li><li>AI 상품 개선 제안</li></ul></div>
-<div class="card pkg"><p class="eyebrow">STANDARD</p><div class="price">150만 원</div><h3 style="margin:0">글로벌 홍보</h3><ul><li>베이직 전체</li><li>다국어 숏폼 5편</li><li>상세페이지 3개 언어</li></ul></div>
-<div class="card pkg"><p class="eyebrow">PREMIUM</p><div class="price">300만 원</div><h3 style="margin:0">마케팅과 판매</h3><ul><li>스탠다드 전체</li><li>공동구매 운영 1개월</li><li>캠페인 성과 분석</li></ul></div>
+<div class="sechead"><p class="eyebrow">05 Business model</p><h2>수익 구조 4단계</h2><p class="note" style="margin:0">모두 실증으로 검증할 가격 가설입니다. 광고 매체비, 제품 공급비, 배송비는 별도입니다. 공공 프로그램 계약액의 약 30%는 허가 요건을 충족한 유학생 활동 보상으로 씁니다.</p></div>
+<div class="grid2">
+<div class="card pkg"><p class="eyebrow">01 B2G 초기 매출</p><div class="price">1,500만 원</div><h3 style="margin:0">전남 농식품 글로벌 마케팅 8주 프로그램</h3><ul><li>대학 RISE 사업단, 지자체, 농식품 지원기관 대상</li><li>기업 10곳, 유학생 패널 100명, 평가 500건</li><li>다국어 콘텐츠 30편, 산지 체험 2회</li></ul></div>
+<div class="card pkg"><p class="eyebrow">02 B2B 시장성 검증</p><div class="price">60만~120만 원</div><h3 style="margin:0">MARKET TEST, GLOBAL LAUNCH</h3><ul><li>상품당 평가 50건, 가격과 구매 의향 분석</li><li>다국어 콘텐츠와 광고 소재 시험</li></ul></div>
+<div class="card pkg"><p class="eyebrow">03 월 구독 반복 매출</p><div class="price">월 39만~79만 원</div><h3 style="margin:0">GROWTH BASIC, PRO</h3><ul><li>월 다국어 콘텐츠 4~8건, 커뮤니티 홍보</li><li>월간 리포트와 판매 분석</li><li>공공사업 참여 기업을 성과 확인 후 전환</li></ul></div>
+<div class="card pkg"><p class="eyebrow">04 거래 수수료 보조 수익</p><div class="price">8~12%</div><h3 style="margin:0">공동구매, 체험 예약</h3><ul><li>공동구매 거래액 8~12%, 체험 예약액 5~10%</li><li>재고 직접 매입 없이 판매 연계</li></ul></div>
 </div>
 <p class="note" style="margin-top:40px">이 화면은 전남대 지역사회 아이디어 경진대회 제출용 작동 시연판입니다. 응답과 활동 기록은 지금 쓰는 기기의 브라우저에만 저장됩니다.</p>
 </section>
@@ -330,7 +331,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <label>관심 활동</label><div class="chk"><label><input type="checkbox" name="a1" checked>시식 설문</label><label><input type="checkbox" name="a2">숏폼, 후기 제작</label><label><input type="checkbox" name="a3">커뮤니티 공유</label></div>
 <label>시간제취업 허가</label><select name="permit"><option value="yes">허가 받음</option><option value="plan">신청 예정</option><option value="no">없음</option></select>
 <div style="margin-top:16px"><button class="btn y">등록하기</button></div>
-<p class="note">유급 활동(크리에이터, 앰버서더)은 활동별 체류자격 요건을 사전에 확인하고, 학교 안내에 따라 허가 범위 안에서만 보상합니다. 판매, 결제, 배송 책임은 운영사가 집니다.</p></form>
+<p class="note">유급 활동(크리에이터, 앰버서더)은 학교 유학생 담당자 확인과 출입국 사전 허가를 받은 뒤 시작하고, 허가 범위 안에서만 보상합니다. 판매, 결제, 배송 책임은 운영사가 집니다.</p></form>
 <div class="card" id="tport"></div>
 </div>
 </section>
@@ -528,7 +529,7 @@ $('#reset').onclick=()=>{responses=responses.filter(r=>r.pid!==curPid);save();re
 
 /* 유학생 테이스터 */
 let taster=S.get('taster',null);const saveT=()=>S.set('taster',taster);
-const LV=[['LEVEL 01','TASTER','학기 100명','시식, 모국어 QR 설문','회당 5천~1만 원 참여 사례'],['LEVEL 02','CREATOR','학기 20명','모국어 리뷰, 숏폼 제작','건당 3만~10만 원 제작비'],['LEVEL 03','AMBASSADOR','국가별 2명, 6명','국가별 커뮤니티 공유','활동비와 적법한 성과 보상'],['LEVEL 04','GLOBAL TALENT','연 2~3명','지역 기업 인턴 추천','기업 근로계약에 따른 급여']];
+const LV=[['LEVEL 01','TASTER','학기 100명','시식, 모국어 QR 설문','회당 5천~1만 원 참여 사례'],['LEVEL 02','CREATOR','학기 20명','모국어 리뷰, 숏폼 제작','건당 3만~10만 원 제작비'],['LEVEL 03','AMBASSADOR','국가별 2명, 6명','국가별 커뮤니티 공유','정액 활동비 (판매 실적 연동 없음)'],['LEVEL 04','GLOBAL TALENT','연 2~3명','지역 기업 인턴 추천','기업 근로계약에 따른 급여']];
 function tLevel(t){if(!t)return -1;if(t.contents>=5&&t.shares>=5)return 3;if(t.contents>=3)return 2;if(t.surveys>=3)return 1;return 0}
 function renderTaster(){const L=tLevel(taster);
 $('#ladder').innerHTML=LV.map((x,i)=>`<div class="lv ${i===L?'on':''}"><i>${x[0]}</i><b>${x[1]}</b><div class="cnt">${x[2]}</div><p><b style="font-size:14px;display:inline;color:var(--ink)">${x[3]}</b><br>보상: ${x[4]}</p></div>`).join('');
