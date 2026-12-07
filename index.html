@@ -116,6 +116,30 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:v
 .ps ul{margin:8px 0 0;padding-left:18px;line-height:1.8}
 @media(max-width:760px){.bighero{grid-template-columns:1fr}.bighero .in{padding:32px 24px;order:2}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:0}.facts div{border-bottom:1px solid var(--line)}.ps{grid-template-columns:1fr}}
 @media(max-width:760px){.facts b{font-size:24px;white-space:nowrap}.facts div{padding:16px}.bighero .btns .btn{padding:10px 16px;font-size:14px;white-space:nowrap}.bighero h1{font-size:34px}}
+.hero3{margin-top:8px}
+.hero3 .top{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;padding:8px 0 28px}
+.hero3 h1{font-size:clamp(34px,4.6vw,56px);line-height:1.14;letter-spacing:-.02em;margin:8px 0 0}
+.hero3 .def{font-size:18px;line-height:1.7;color:var(--sub);margin:0 0 18px}.hero3 .def b{color:var(--ink)}
+.hero3 .photo{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1368/724;background:#eee}
+.hero3 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block}
+.hero3 .photo .tag{position:absolute;right:12px;top:12px}
+.logic{margin-top:28px;border:1px solid var(--line);border-radius:10px;padding:28px}
+.logic h2{margin:0 0 6px;font-size:26px}.logic>p{margin:0 0 22px;color:var(--sub)}
+.actors{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:0;align-items:stretch;position:relative}
+.actor{border:1px solid var(--line);border-radius:10px;padding:20px;background:#fff;position:relative;z-index:1}
+.actor.mid{background:#14281e;color:#fff;border-color:#14281e}
+.actor small{display:block;font-size:13px;font-weight:600;color:var(--yuja-d);margin-bottom:6px}.actor.mid small{color:#e8b64c}
+.actor h3{margin:0 0 10px;font-size:20px}
+.actor dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:14px;line-height:1.55}
+.actor dt{font-weight:700;white-space:nowrap}.actor dd{margin:0;color:var(--sub)}.actor.mid dd{color:rgba(255,255,255,.82)}
+.link{display:flex;align-items:center;justify-content:center;padding:0 10px}
+.actors{grid-template-columns:1fr 48px 1.15fr 48px 1fr}
+.link span{display:block;width:100%;height:2px;background:var(--line);position:relative}
+.link span:before,.link span:after{content:'';position:absolute;top:-4px;width:10px;height:10px;border-radius:50%;background:#e8b64c}
+.link span:before{left:-2px}.link span:after{right:-2px}
+.bottomrow{margin-top:14px;border:1px dashed #c9c3b5;border-radius:10px;padding:16px 20px;display:flex;gap:24px;flex-wrap:wrap;font-size:15px}
+.bottomrow b{white-space:nowrap}
+@media(max-width:900px){.hero3 .top{grid-template-columns:1fr;gap:12px}.actors{grid-template-columns:1fr}.link{height:28px}.link span{width:2px;height:100%}.link span:before{left:-4px;top:-2px}.link span:after{left:-4px;right:auto;top:auto;bottom:-2px}.logic{padding:20px}}
 </style>
 <style>
 :root{--ink:#0c0c0d;--sub:#6e6e73;--line:#e8e8ea;--paper:#ffffff;--soft:#f5f5f7;--yuja:#f2a516;--yuja-d:#b97500;--green:#2f6b4a;--red:#b5483a}
@@ -224,9 +248,22 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <main>
 <!-- 1 소개 -->
 <section id="s-intro">
-<div class="bighero"><div class="in"><p class="eyebrow">전남대학교 지역사회 아이디어 경진대회 출품 시연판</p><h1>전남의 맛을,<br>세계의 청년이<br>먼저 맛봅니다.</h1>
-<p>전남대 외국인 유학생이 전남 농식품의 첫 외국인 소비자이자 모국어 마케터가 됩니다. 시식 평가에서 공동구매, 산지 방문, 지역 기업 취업까지 <b style="color:#e8b64c">실제 구매와 방문으로 측정</b>합니다.</p>
-<div class="btns"><a class="btn y" href="#survey">시식 설문 체험하기</a><a class="btn w" href="#taster">유학생으로 참여</a><a class="btn w" href="#company">기업으로 시작</a></div></div><div class="pic"><img src="img/hero_people.jpg" alt="여러 나라 유학생들이 전남 농식품을 함께 시식하는 모습"><span class="tag">연출 이미지</span></div></div>
+<div class="hero3">
+<div class="top"><div><p class="eyebrow">전남대학교 지역사회 아이디어 경진대회 출품 시연판</p><h1>전남의 맛을,<br>세계의 청년이 먼저 맛봅니다.</h1></div>
+<div><p class="def"><b>K-AGRI GLOBAL LOOP</b>는 전남 농식품 기업이 외국인 고객을 찾을 수 있도록, <b>전남대 외국인 유학생이 직접 맛보고 평가하고 알리는</b> AI 마케팅 서비스입니다.</p>
+<div class="btns"><a class="btn y" href="#survey">시식 설문 체험하기</a><a class="btn w" href="#taster">유학생으로 참여</a><a class="btn w" href="#company">기업으로 시작</a></div></div></div>
+<div class="photo"><img src="img/hero_people.jpg" alt="여러 나라 유학생들이 전남 농식품을 함께 시식하는 모습"><span class="tag">연출 이미지</span></div>
+</div>
+<div class="logic"><h2>한눈에 보는 서비스 구조</h2><p>세 주체가 서로 필요한 것을 주고받고, 그 결과가 지역 소비로 남습니다.</p>
+<div class="actors">
+<div class="actor"><small>공급</small><h3>전남 농식품 기업</h3><dl><dt>주는 것</dt><dd>상품, 시식 제품, 서비스 이용료</dd><dt>얻는 것</dt><dd>국가별 반응 리포트, 상품 개선안, 외국인 판로</dd></dl></div>
+<div class="link"><span></span></div>
+<div class="actor mid"><small>운영</small><h3>K-AGRI GLOBAL LOOP</h3><dl><dt>하는 일</dt><dd>QR 시식 설문, AI 국가별 분석, 모국어 콘텐츠 검수, 공동구매 주문과 배송, 성과 측정</dd><dt>버는 방법</dt><dd>공공 프로그램, 기업 검증과 월 구독, 거래 수수료</dd></dl></div>
+<div class="link"><span></span></div>
+<div class="actor"><small>참여</small><h3>전남대 유학생</h3><dl><dt>하는 일</dt><dd>시식 평가, 모국어 후기와 숏폼, 커뮤니티 공유</dd><dt>얻는 것</dt><dd>활동 보상, 포트폴리오, 지역 기업 인턴 추천</dd></dl></div>
+</div>
+<div class="bottomrow"><b>그 결과</b><span>외국인 소비자가 공동구매로 전남 농식품을 사고</span><span>남도 산지와 주변 상권을 찾아가며</span><span>기업은 검증된 상품만 해외로 보냅니다</span></div>
+</div>
 <div class="facts">
 <div><b>약 2,000명</b><span>전남대 외국인 유학생</span><small>코리아타임스, 2026.2</small></div>
 <div><b>5%</b><span>광주, 전남 유학생 정주율 수준</span><small>트윅, 2026.4</small></div>
