@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>K-AGRI TASTE LOOP</title>
+<title>K-AGRI GLOBAL LOOP</title>
 <meta name="description" content="전남 농식품의 지역 실증과 해외 수출 사전검증 플랫폼 시연판">
 <style>
 @font-face{font-family:Pretendard;src:url(PretendardVariable.woff2) format("woff2");font-weight:45 920;font-display:swap}
@@ -91,6 +91,15 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:v
 .cert{border:2px solid var(--ink);border-radius:16px;padding:24px;text-align:center;margin-top:14px}
 .chk{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}.chk label{font-weight:400;display:flex;gap:6px;align-items:center;margin:0}.chk input{width:auto}
 @media(max-width:900px){.grid3,.ladder{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid3,.ladder{grid-template-columns:1fr}}
+
+/* Editorial banners: live typography, shared with the site */
+.editorial-banner{display:grid;grid-template-columns:1.08fr 1fr;min-height:240px;margin:32px 0 24px;background:#eeeee5;border:1px solid #dcded2;overflow:hidden;border-radius:3px;font-family:Pretendard,system-ui,sans-serif;color:#254638}
+.editorial-copy{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;min-width:0}
+.editorial-copy .editorial-kicker{font-size:11px;letter-spacing:.13em;font-weight:650;color:#617267;margin:0 0 15px}
+.editorial-copy h2{font-family:inherit;font-size:clamp(25px,3.2vw,39px);font-weight:720;line-height:1.24;letter-spacing:-.045em;margin:0 0 15px;color:#254638;word-break:keep-all}
+.editorial-copy p:last-child{margin:0;font-size:14px;color:#4f6156;line-height:1.6;word-break:keep-all}
+.editorial-photo{position:relative;min-height:240px;overflow:hidden}.editorial-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.editorial-photo span{position:absolute;bottom:9px;right:12px;background:#fffdf5;color:#37483e;font-size:10px;padding:2px 7px}
+@media(max-width:650px){.editorial-banner{grid-template-columns:1fr}.editorial-photo{min-height:190px}.editorial-copy{padding:25px}.editorial-copy h2{font-size:29px}}
 </style>
 <style>
 :root{--ink:#0c0c0d;--sub:#6e6e73;--line:#e8e8ea;--paper:#ffffff;--soft:#f5f5f7;--yuja:#f2a516;--yuja-d:#b97500;--green:#2f6b4a;--red:#b5483a}
@@ -207,7 +216,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 </div>
 <div class="stats"><div><b>6개 언어</b><span>모국어 시식 설문</span></div><div><b>4단계</b><span>유학생 성장 사다리</span></div><div><b>3개국</b><span>외국인 커뮤니티 공동구매</span></div><div><b>AI 리포트</b><span>국가별 반응 분석</span></div></div>
 
-<div class="ph" style="margin-top:28px;border-radius:16px;overflow:hidden"><img src="img/banner_main.jpg" alt="여러 나라 유학생들이 전남 농식품을 함께 시식하는 모습" style="width:100%;display:block"><span class="tag">연출 이미지</span></div>
+<div class="editorial-banner"><div class="editorial-copy"><p class="editorial-kicker">LOCAL FOOD, GLOBAL CONNECTION</p><h2>전남의 좋은 상품에<br>새로운 고객을 연결합니다.</h2><p>모국어 소비자 평가에서 지역상품 구매까지.</p></div><div class="editorial-photo"><img src="img/survey.jpg" alt="서비스 개념을 보여주는 연출 이미지" loading="lazy"><span>연출 이미지</span></div></div>
 <div class="sechead"><p class="eyebrow">01 How it works</p><h2>시식에서 판매, 취업까지<br>하나의 루프로 연결합니다</h2></div>
 <div class="steps s5">
 <div class="step"><b>01 기업 상품 등록</b>전남 농식품 기업이 상품을 올리면 다국어 시식 QR이 만들어집니다</div>
@@ -320,7 +329,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <section id="s-taster">
 <div class="sechead top"><p class="eyebrow">For JNU International Students</p><h2>유학생 테이스터 성장 사다리</h2></div>
 <p class="lead">시식 평가로 시작해 콘텐츠 제작, 커뮤니티 마케팅, 지역 기업 인턴까지. 단계가 오를수록 보상과 경력 기회가 커집니다.</p>
-<div class="ph" style="margin-top:28px;border-radius:16px;overflow:hidden"><img src="img/banner_ladder.jpg" alt="테이스터, 크리에이터, 앰버서더, 글로벌 인재 4단계" style="width:100%;display:block"><span class="tag">연출 이미지</span></div>
+<div class="editorial-banner"><div class="editorial-copy"><p class="editorial-kicker">GLOBAL TALENT</p><h2>경험이 경력이 되는<br>유학생 성장 사다리</h2><p>테이스터 / 크리에이터 / 앰버서더 / 글로벌 인재</p></div><div class="editorial-photo"><img src="img/report.jpg" alt="서비스 개념을 보여주는 연출 이미지" loading="lazy"><span>연출 이미지</span></div></div>
 <div class="ladder" id="ladder" style="margin-top:16px"></div>
 <p class="note">1~3단계는 학기당, 4단계는 연간 목표 인원입니다. 보상액은 사업 설계를 위한 예시입니다.</p>
 <div class="grid2" style="margin-top:20px">
@@ -363,7 +372,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <section id="s-namdo">
 <div class="sechead top"><p class="eyebrow">Global Namdo Experience</p><h2>남도 체험 연결</h2></div>
 <p class="lead">유학생이 산지와 상권을 직접 찾아가 소비하고 알립니다. 모국어 콘텐츠의 QR에서 상품 구매와 체험 예약을 함께 연결합니다.</p>
-<div class="ph" style="margin-top:28px;border-radius:16px;overflow:hidden"><img src="img/banner_loop.jpg" alt="농가와 시장을 잇는 지역 소비의 선순환" style="width:100%;display:block"><span class="tag">연출 이미지</span></div>
+<div class="editorial-banner"><div class="editorial-copy"><p class="editorial-kicker">LOCAL ECONOMY</p><h2>지역에서 시작하는<br>소비의 선순환</h2><p>농가의 상품, 지역 상점의 매출, 청년의 성장.</p></div><div class="editorial-photo"><img src="img/coupon.jpg" alt="서비스 개념을 보여주는 연출 이미지" loading="lazy"><span>연출 이미지</span></div></div>
 <div class="grid3" id="namdo" style="margin-top:16px"></div>
 <p class="note">모두 후보지이며 협의 전입니다. 별도 관광사업이 아니라 농식품 마케팅에 현장 소비를 결합하는 방식입니다.</p>
 </section>
