@@ -141,6 +141,28 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:v
 .bottomrow{margin-top:14px;border:1px dashed #c9c3b5;border-radius:10px;padding:16px 20px;display:flex;gap:24px;flex-wrap:wrap;font-size:15px}
 .bottomrow b{white-space:nowrap}
 @media(max-width:900px){.hero3 .top{grid-template-columns:1fr;gap:12px}.actors{grid-template-columns:1fr}.link{height:28px}.link span{width:2px;height:100%}.link span:before{left:-4px;top:-2px}.link span:after{left:-4px;right:auto;top:auto;bottom:-2px}.logic{padding:20px}}
+.h4{padding:40px 0 8px}.h4 h1{font-size:clamp(40px,6vw,72px);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;color:#1d2a22}
+.h4 .def{font-size:19px;line-height:1.6;color:#3d4640;max-width:640px;margin:0 0 26px}
+.h4 .btn.y{background:#1f3d2b;border-color:#1f3d2b;color:#fff}.h4 .btn.w{border-color:#1f3d2b;color:#1f3d2b}
+.h4 .photo{margin-top:36px;border-radius:6px;overflow:hidden;aspect-ratio:1358/600;position:relative}
+.h4 .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.h4 .photo .tag{position:absolute;right:12px;bottom:12px;top:auto;left:auto;width:auto}
+.sec4{padding:72px 0 0}.sec4 .lab{font-size:14px;font-weight:600;color:#7a6a3a;margin:0 0 10px}
+.sec4 h2{font-size:clamp(26px,3.2vw,36px);letter-spacing:-.02em;margin:0 0 28px;color:#1d2a22}
+.struct{display:grid;grid-template-columns:1fr 1.2fr 1fr;border-top:2px solid #1d2a22}
+.struct>div{padding:24px 22px 26px;border-right:1px solid #ddd8cc}.struct>div:last-child{border-right:0}
+.struct .core{background:#1f3d2b;color:#f6f2e8}
+.struct h3{font-size:20px;margin:0 0 12px}.struct p{margin:0;font-size:15px;line-height:1.7;color:#4a524c}.struct .core p{color:#d9dccf}
+.struct .who{font-size:13px;color:#7a6a3a;margin-bottom:6px;font-weight:600}.struct .core .who{color:#e3c77d}
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid #1d2a22}
+.steps4 a{display:block;padding:22px 20px 26px;border-right:1px solid #ddd8cc;color:inherit;text-decoration:none}.steps4 a:last-child{border-right:0}
+.steps4 a:hover{background:#f6f2e8}.steps4 small{font-size:13px;color:#7a6a3a;font-weight:700}.steps4 b{display:block;font-size:20px;margin:8px 0 6px}.steps4 span{font-size:15px;color:#4a524c;line-height:1.6}
+.ladder4{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid #1d2a22}
+.ladder4 div{padding:22px 20px;border-right:1px solid #ddd8cc}.ladder4 div:last-child{border-right:0}
+.ladder4 small{font-size:12px;color:#7a6a3a;font-weight:700;letter-spacing:.04em}.ladder4 b{display:block;font-size:19px;margin:6px 0}.ladder4 span{font-size:15px;color:#4a524c}
+.lad-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:40px;align-items:end;margin-bottom:24px}.lad-wrap p{margin:0;color:#4a524c;line-height:1.7}
+.subnav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.subnav a{font-size:14px;padding:6px 12px;border:1px solid #ddd8cc;border-radius:4px;color:#1d2a22;text-decoration:none}.subnav a:hover{background:#f6f2e8}
+@media(max-width:860px){.struct,.steps4,.ladder4{grid-template-columns:1fr 1fr}.struct{grid-template-columns:1fr}.struct>div{border-right:0;border-bottom:1px solid #ddd8cc}.lad-wrap{grid-template-columns:1fr;gap:10px}.steps4 a:nth-child(2),.ladder4 div:nth-child(2){border-right:0}.steps4 a,.ladder4 div{border-bottom:1px solid #ddd8cc}.h4 .photo{aspect-ratio:4/3}}
 </style>
 <style>
 :root{--ink:#0c0c0d;--sub:#6e6e73;--line:#e8e8ea;--paper:#ffffff;--soft:#f5f5f7;--yuja:#f2a516;--yuja-d:#b97500;--green:#2f6b4a;--red:#b5483a}
@@ -242,49 +264,42 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 <header><div class="bar">
 <div class="logo">K-AGRI <span>GLOBAL LOOP</span></div>
 <span class="demo">시연 버전</span>
-<nav id="nav">
-<a href="#intro">소개</a><a href="#taster">유학생 테이스터</a><a href="#company">제품 등록</a><a href="#survey">시식 설문</a><a href="#report">리포트</a><a href="#community">공동구매</a><a href="#namdo">남도 체험</a><a href="#store">점포</a><a href="#global">해외 검증</a>
-</nav></div></header>
+<nav id="nav"><a href="#intro">소개</a><a href="#company">기업 서비스</a><a href="#taster">유학생 참여</a><a href="#survey">시식과 구매</a><a href="#namdo">남도 체험</a></nav></div></header>
 
 <main>
 <!-- 1 소개 -->
 <section id="s-intro">
-<div class="hero3">
-<div class="top"><div><p class="eyebrow">전남대학교 지역사회 아이디어 경진대회 출품 시연판</p><h1>전남의 맛을,<br>세계의 청년이 먼저 맛봅니다.</h1></div>
-<div><p class="def"><b>K-AGRI GLOBAL LOOP</b>는 전남 농식품 기업이 외국인 고객을 찾을 수 있도록, <b>전남대 외국인 유학생이 직접 맛보고 평가하고 알리는</b> AI 마케팅 서비스입니다.</p>
-<div class="btns"><a class="btn y" href="#survey">시식 설문 체험하기</a><a class="btn w" href="#taster">유학생으로 참여</a><a class="btn w" href="#company">기업으로 시작</a></div></div></div>
-<div class="photo"><img src="img/hero_people.jpg" alt="여러 나라 유학생들이 전남 농식품을 함께 시식하는 모습"><span class="tag">연출 이미지</span></div>
+<div class="h4">
+<h1>전남 농식품에<br>새로운 고객을.</h1>
+<p class="def">전남대 유학생과 지역 외국인을 연결하는 <b>농식품 소비자 조사와 AI 글로벌 마케팅</b> 플랫폼입니다.</p>
+<div class="btns"><a class="btn y" href="#company">기업 서비스</a><a class="btn w" href="#taster">유학생 참여</a></div>
+<div class="photo"><img src="img/hero_people.jpg" alt="여러 나라 유학생들이 전남 농식품을 시식하는 모습"><span class="tag">연출 이미지</span></div>
 </div>
-<div class="logic"><h2>한눈에 보는 서비스 구조</h2><p>세 주체가 서로 필요한 것을 주고받고, 그 결과가 지역 소비로 남습니다.</p>
-<div class="actors">
-<div class="actor"><small>공급</small><h3>전남 농식품 기업</h3><dl><dt>주는 것</dt><dd>상품, 시식 제품, 서비스 이용료</dd><dt>얻는 것</dt><dd>국가별 반응 리포트, 상품 개선안, 외국인 판로</dd></dl></div>
-<div class="link"><span></span></div>
-<div class="actor mid"><small>운영</small><h3>K-AGRI GLOBAL LOOP</h3><dl><dt>하는 일</dt><dd>QR 시식 설문, AI 국가별 분석, 모국어 콘텐츠 검수, 공동구매 주문과 배송, 성과 측정</dd><dt>버는 방법</dt><dd>공공 프로그램, 기업 검증과 월 구독, 거래 수수료</dd></dl></div>
-<div class="link"><span></span></div>
-<div class="actor"><small>참여</small><h3>전남대 유학생</h3><dl><dt>하는 일</dt><dd>시식 평가, 모국어 후기와 숏폼, 커뮤니티 공유</dd><dt>얻는 것</dt><dd>활동 보상, 포트폴리오, 지역 기업 인턴 추천</dd></dl></div>
-</div>
-<div class="bottomrow"><b>그 결과</b><span>외국인 소비자가 공동구매로 전남 농식품을 사고</span><span>남도 산지와 주변 상권을 찾아가며</span><span>기업은 검증된 상품만 해외로 보냅니다</span></div>
-</div>
-<div class="facts">
-<div><b>약 2,000명</b><span>전남대 외국인 유학생</span><small>코리아타임스, 2026.2</small></div>
-<div><b>5%</b><span>광주, 전남 유학생 정주율 수준</span><small>트윅, 2026.4</small></div>
-<div><b>6개 언어</b><span>모국어 시식 설문 작동 중</span><small>이 시연판 기준</small></div>
-<div><b>4단계</b><span>테이스터에서 기업 인턴까지</span><small>유학생 성장 사다리</small></div>
-</div>
-<div class="ps">
-<div class="card bad"><p class="eyebrow">지금의 문제</p><h3>상품은 있는데, 외국인 반응을 알 길이 없습니다</h3><ul class="note"><li>해외 시장조사와 박람회는 작은 기업에 너무 비쌉니다</li><li>지역 외국인은 생활 소비자인데 모국어 정보와 구매 경로가 없습니다</li><li>유학생은 졸업하면 대부분 지역을 떠납니다</li></ul></div>
-<div class="card good"><p class="eyebrow">이렇게 바꿉니다</p><h3>유학생이 맛보고, 알리고, 팔고, 취업합니다</h3><ul><li>모국어 QR 시식 평가와 AI 국가별 리포트</li><li>모국어 콘텐츠와 외국인 커뮤니티 공동구매</li><li>남도 산지 체험과 지역 기업 인턴 추천</li></ul></div>
-</div>
-<div class="sechead"><p class="eyebrow">이용 흐름</p><h2>시식에서 지역소비까지</h2></div>
-<div class="simple-flow"><a href="#company"><small>01</small><b>상품 등록</b><span>기업이 상품을 등록하고 QR 생성</span></a><a href="#survey"><small>02</small><b>모국어 평가</b><span>유학생이 시식하고 소비자 반응 기록</span></a><a href="#report"><small>03</small><b>시장 분석</b><span>맛, 가격, 구매의향을 분석해 개선</span></a><a href="#community"><small>04</small><b>지역 구매</b><span>다국어 홍보와 공동구매 연결</span></a><a href="#namdo"><small>05</small><b>남도 방문</b><span>산지 체험과 주변 상권 소비 연결</span></a></div>
-<div class="editorial-banner"><div class="editorial-copy"><p class="editorial-kicker">유학생 성장</p><h2>경험이 경력이 되는<br>유학생 성장 사다리</h2><p>테이스터 / 크리에이터 / 앰버서더 / 지역기업 인턴 연계</p><a class="btn w sm" style="margin-top:18px" href="#taster">성장 프로그램 보기</a></div><div class="editorial-photo"><img src="img/report.jpg" alt="지역기업 마케팅 실무 개념" loading="lazy"><span>연출 이미지</span></div></div>
-<div class="sechead"><p class="eyebrow">지역에 남는 것</p><h2>지역에 남는 소비, 지역에서 성장하는 인재</h2></div><div class="simple-benefits"><div><h3>지역기업</h3><p>외국인 소비자 반응과 신규 판로 확보</p></div><div><h3>유학생</h3><p>모국어 마케팅 실무와 적법한 활동 보상</p></div><div><h3>지역 상권</h3><p>상품 구매와 산지 방문, 재구매 확대</p></div></div>
-<p class="note" style="margin-top:28px">실증 계획: 6개월간 기업 5곳, 유학생 100명, 소비자 평가 500건을 목표로 구매와 방문 성과를 검증합니다. 대학 및 기업 협력은 제안 단계입니다.</p>
-<p class="note">작동 시연판입니다. 기록은 현재 브라우저에 저장되며 실제 결제, 공유 데이터베이스 및 고도화된 AI 분석은 후속 개발 대상입니다.</p>
+
+<div class="sec4"><p class="lab">핵심 사업 구조</p><h2>기업은 고객을 얻고, 유학생은 경력을 얻습니다</h2>
+<div class="struct">
+<div><p class="who">고객</p><h3>전남 농식품 기업</h3><p>상품을 맡기고, 외국인 소비자 반응과 개선안, 새로운 판로를 얻습니다.</p></div>
+<div class="core"><p class="who">플랫폼</p><h3>K-AGRI GLOBAL LOOP</h3><p>QR 시식 조사, AI 소비자 분석, 다국어 마케팅, 공동구매와 산지 체험 연결을 운영합니다.</p></div>
+<div><p class="who">참여자</p><h3>유학생과 지역 외국인</h3><p>맛보고 평가하고 알리며, 활동 보상과 실무 경력을 얻습니다.</p></div>
+</div></div>
+
+<div class="sec4"><p class="lab">서비스 이용 방법</p><h2>네 단계로 운영됩니다</h2>
+<div class="steps4">
+<a href="#company"><small>01</small><b>상품 등록</b><span>지역 기업이 농식품을 등록하고 시식 QR을 받습니다</span></a>
+<a href="#survey"><small>02</small><b>소비자 검증</b><span>유학생이 시식하고 모국어로 평가합니다</span></a>
+<a href="#report"><small>03</small><b>글로벌 마케팅</b><span>AI가 반응을 분석하고 다국어 콘텐츠를 만듭니다</span></a>
+<a href="#community"><small>04</small><b>지역소비 연결</b><span>공동구매, 농가 체험, 주변 상권 방문으로 이어집니다</span></a>
+</div></div>
+
+<div class="sec4"><div class="lad-wrap"><div><p class="lab">유학생 성장 프로그램</p><h2 style="margin:0">경험이 경력이 되는<br>성장 사다리</h2></div><p>시식 평가로 시작해 콘텐츠 제작, 커뮤니티 마케팅을 거쳐 지역 기업 인턴으로 이어집니다. 유급 활동은 학교 확인과 출입국 허가 범위 안에서만 운영합니다.</p></div>
+<div class="ladder4"><div><small>TASTER</small><b>시식 평가</b><span>모국어 QR 설문</span></div><div><small>CREATOR</small><b>콘텐츠</b><span>모국어 후기와 숏폼</span></div><div><small>AMBASSADOR</small><b>마케팅</b><span>국가별 커뮤니티 안내</span></div><div><small>TALENT</small><b>인턴 연계</b><span>지역 기업 추천</span></div></div>
+<div class="btns" style="margin-top:22px"><a class="btn w" href="#taster">성장 프로그램 보기</a></div>
+<p class="note" style="margin-top:56px">작동 시연판입니다. 기록은 지금 쓰는 브라우저에만 저장되며, 실제 결제와 공유 데이터베이스는 후속 개발 대상입니다.</p></div>
 </section>
 
 <!-- 2 제품 등록 -->
 <section id="s-company">
+<div class="subnav"><a href="#company">제품 등록</a><a href="#report">소비자 분석 리포트</a><a href="#global">해외 검증 계획</a></div>
 <div class="sechead top"><p class="eyebrow">기업</p><h2>제품 등록</h2></div><p class="lead">제품을 등록하면 시식 설문 QR이 만들어집니다.</p>
 <div class="grid2">
 <form class="card" id="pform">
@@ -305,6 +320,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 
 <!-- 3 설문 -->
 <section id="s-survey">
+<div class="subnav"><a href="#survey">시식 설문</a><a href="#community">공동구매</a><a href="#store">점포 쿠폰 처리</a></div>
 <div class="grid2">
 <div>
 <div class="langs" id="langs"></div>
@@ -325,6 +341,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 
 <!-- 점포 -->
 <section id="s-store">
+<div class="subnav"><a href="#survey">시식 설문</a><a href="#community">공동구매</a><a href="#store">점포 쿠폰 처리</a></div>
 <div class="sechead top"><p class="eyebrow">참여 점포</p><h2>쿠폰 사용 처리</h2></div><p class="lead">손님이 보여준 쿠폰 번호를 넣고 구매 금액을 기록합니다.</p>
 <div class="grid2">
 <form class="card" id="rform">
@@ -340,6 +357,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 
 <!-- 리포트 -->
 <section id="s-report">
+<div class="subnav"><a href="#company">제품 등록</a><a href="#report">소비자 분석 리포트</a><a href="#global">해외 검증 계획</a></div>
 <div class="row" style="align-items:end;flex-wrap:wrap">
 <div style="flex:3"><p class="eyebrow">분석 결과</p><h2>기업 리포트</h2><p class="lead" style="margin:0">맛 평가와 실제 구매를 함께 봅니다.</p></div>
 <div style="flex:1;min-width:200px"><select id="rp"></select></div>
@@ -371,6 +389,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 
 <!-- 커뮤니티 공동구매 -->
 <section id="s-community">
+<div class="subnav"><a href="#survey">시식 설문</a><a href="#community">공동구매</a><a href="#store">점포 쿠폰 처리</a></div>
 <div class="sechead top"><p class="eyebrow">공동구매</p><h2>외국인 커뮤니티 공동구매</h2></div>
 <p class="lead">운영사가 국가별 채널 운영, 주문, 결제, 배송, 고객 응대를 대행합니다. 유학생 앰버서더는 모국어 후기와 링크만 공유합니다.</p>
 <div class="grid3">
@@ -403,6 +422,7 @@ footer{max-width:none;margin:0;padding:48px 28px;background:var(--ink);color:rgb
 
 <!-- 해외 -->
 <section id="s-global">
+<div class="subnav"><a href="#company">제품 등록</a><a href="#report">소비자 분석 리포트</a><a href="#global">해외 검증 계획</a></div>
 <p class="eyebrow">3단계 해외 확장</p><br><span class="plan">2027 하반기 이후 계획, 아직 작동 기능 아님</span>
 <h2>해외 현지 검증</h2>
 <p class="lead">국내 외국인 시장에서 검증한 상품을 유학생 고국 네트워크를 통해 현지 소비자에게 소량 보내 다시 맛보게 합니다. 국내 외국인 반응은 해외 수요를 대표하지 않기 때문입니다.</p>
@@ -438,7 +458,7 @@ const won=n=>Number(n||0).toLocaleString('ko-KR')+'원';
 const views=['intro','taster','company','survey','coupon','store','report','community','namdo','global'];
 function route(){let h=location.hash.slice(1);if(!views.includes(h))h='intro';
 views.forEach(v=>$('#s-'+v).classList.toggle('on',v===h));
-document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+const G={report:'company',global:'company',community:'survey',store:'survey',coupon:'survey'};document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(G[h]||h)));
 ({taster:renderTaster,company:renderCompany,survey:renderSurvey,store:renderStore,report:renderReport,community:renderCommunity,namdo:renderNamdo}[h]||(()=>{}))();window.scrollTo(0,0)}
 addEventListener('hashchange',route);
 
